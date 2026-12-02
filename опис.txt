@@ -1,0 +1,232 @@
+==============================================================
+  PDFCRAFT — ДЕТАЛЬНИЙ ОПИС ПРОЕКТУ
+  Автор: Dmytro
+  Дата: 2026-06-02
+==============================================================
+
+
+1. ЗАГАЛЬНА ІДЕЯ
+--------------
+PDFCraft — це веб-застосунок для роботи з PDF-файлами, розгорнутий локально
+та у Docker-контейнерах. Надає набір інструментів для маніпуляцій з PDF
+безпосередньо в браузері або через серверну обробку. Не потребує реєстрації,
+не зберігає файли довше 30 хвилин. Цільова аудиторія — офісні та домашні
+користувачі, яким потрібно швидко обробити документи без сторонніх сервісів.
+
+
+2. ТЕХНІЧНИЙ СТЕК
+-----------------
+
+  FRONTEND
+  --------
+  - React 18 (SPA)
+  - Vite (збірник, dev-сервер)
+  - CSS-змінні (власна design system, без Tailwind)
+  - PDF.js — рендеринг сторінок PDF у браузері
+  - pdf-lib — клієнтська маніпуляція з PDF (розворот, видалення сторінок тощо)
+  - JSZip — пакування результатів у ZIP для batch-завантаження
+  - axios — HTTP-запити до бекенду
+
+  BACKEND
+  -------
+  - Python 3 / Flask — REST API, порт 5000 (у Docker 5001)
+  - flask-cors — дозволяє запити з будь-якого origin
+  - pikepdf — об'єднання PDF на сервері
+  - pdf2docx — конвертація PDF → DOCX
+  - LibreOffice (soffice CLI) — конвертація Office-документів у PDF
+  - Playwright — конвертація HTML → PDF (через Chromium)
+
+  ІНФРАСТРУКТУРА
+  --------------
+  - Docker + docker-compose (два сервіси: backend, frontend)
+  - Nginx — роздача React SPA та проксі до Flask
+  - GitLab CI (.gitlab-ci.yml) — автоматизований пайплайн
+  - Makefile — зручні команди (make dev, make build тощо)
+
+
+3. АРХІТЕКТУРА ПРОЕКТУ
+----------------------
+
+  D:\PDF_WEB\
+  ├── backend\              — Flask API
+  │   ├── app.py            — головний файл, усі маршрути /api/*
+  │   ├── pdf_processor.py  — злиття PDF (pikepdf)
+  │   ├── converter.py      — уніфікований рушій конвертації
+  │   ├── pdf_to_html.py    — PDF → HTML (Playwright)
+  │   ├── requirements.txt
+  │   └── Dockerfile
+  │
+  ├── frontend\             — React SPA
+  │   ├── src\
+  │   │   ├── App.jsx       — головний компонент, маршрутизація між інструментами
+  │   │   ├── main.jsx      — точка входу, монтування React
+  │   │   ├── index.css     — глобальні стилі + design system (CSS-змінні)
+  │   │   ├── context\
+  │   │   │   └── PdfFilesContext.jsx  — глобальний стейт файлів
+  │   │   ├── components\   — всі UI-компоненти (докладно у розділі 4)
+  │   │   ├── utils\
+  │   │   │   ├── pdfLoader.js    — безпечне завантаження PDF через PDF.js
+  │   │   │   ├── batchZip.js     — ZIP-пакування batch-результатів
+  │   │   │   └── memoryUtils.js  — контроль пам'яті (evict кешованих PDF)
+  │   │   ├── config\
+  │   │   │   ├── limits.js       — ліміти (розмір файлу, кількість)
+  │   │   │   └── toolsConfig.js  — конфігурація інструментів, статистика
+  │   │   ├── pdfCache.js   — кеш об'єктів PDFDocument (PDF.js)
+  │   ├── public\
+  │   └── Dockerfile
+  │
+  ├── docker-compose.yml
+  ├── .env / .env.example   — змінні оточення (PORT, API_URL тощо)
+  ├── Makefile
+  ├── .gitlab-ci.yml
+  └── README.md
+
+
+4. ІНСТРУМЕНТИ (TOOLS)
+----------------------
+Кожен інструмент — окремий React-компонент, підключений через lazy import.
+Між інструментами користувач переходить через бічну навігаційну панель.
+
+  ІНСТРУМЕНТ          ФАЙЛ КОМПОНЕНТА             ОПИС
+  ------------------  --------------------------  ----------------------------
+  Головна (home)      LandingPage.jsx             Сторінка-вступ з картками
+  Об'єднання          App.jsx (merge, inline)     Злиття кількох PDF в один
+  Розділення          PDFSplitter.jsx             Поділ PDF на частини
+  Сторінки            PDFPages.jsx                Видалення/переупорядкування
+  Стиснення           PDFCompressor.jsx           Зменшення розміру PDF
+  Конвертер           PDFConverterUnified.jsx     Office→PDF та PDF→DOCX
+  Нумерація           PDFPageNumbers.jsx          Додавання номерів сторінок
+  Редагування         PDFEditor.jsx               Редактор (rotate, delete)
+  Пошук               PDFSearch.jsx               Пошук тексту по кількох PDF
+  Перейменування      PDFRenameId.jsx             Batch-перейменування з ID
+
+  Допоміжні компоненти:
+  - FileDropZone.jsx     — drag-and-drop зона завантаження файлів
+  - FileList.jsx         — список завантажених файлів
+  - FileItem.jsx         — один рядок у FileList
+  - FinalPageOrder.jsx   — drag-and-drop фінального порядку сторінок
+  - ToolSwitcherPanel.jsx — "Що далі?" — навігація між інструментами
+  - ResultPanel.jsx      — панель результату після операції
+  - ProgressBar.jsx      — прогрес обробки
+  - PDFPreview.jsx       — превʼю однієї сторінки
+  - PDFViewer.jsx        — повний перегляд PDF
+  - PDFPreviewModal.jsx  — модальний перегляд сторінки
+  - FilePreviewModal.jsx — модальний перегляд файлу
+  - PageSelector.jsx     — вибір діапазону сторінок
+  - ThemeToggle.jsx      — перемикач теми (світла/темна)
+  - PDFCraftLogo.jsx     — брендовий логотип
+  - ErrorBoundary.jsx    — обробка React-помилок
+  - CompressionSettings.jsx — налаштування стиснення
+  - PostActionBlock.jsx  — блок дій після результату
+  - ToolSwitchModal.jsx  — підтвердження переходу між інструментами
+  - BatchDownloadPanel.jsx — завантаження кількох файлів
+  - HardLimitModal.jsx   — попередження про жорсткий ліміт
+  - LimitWarningBanner.jsx — банер м'якого ліміту
+  - PatternedBackground.jsx — декоративний фон
+
+
+5. ГЛОБАЛЬНИЙ СТЕЙТ (PdfFilesContext)
+--------------------------------------
+PdfFilesContext.jsx — єдине джерело правди для списку PDF-файлів.
+
+- Всі інструменти отримують файли з ctxFiles при монтуванні (auto-load).
+- Pipeline-патерн: після операції результат інʼєктується назад у ctxFiles,
+  щоб наступний інструмент отримав його автоматично без повторного завантаження.
+- ToolSwitcherPanel отримує props getResultFile + resultInfo і при переході
+  передає результуючий файл у контекст.
+
+
+6. BACKEND API (Flask)
+----------------------
+Базовий URL (dev): http://localhost:5000
+Базовий URL (Docker): http://localhost:5001
+
+  МАРШРУТ                   МЕТОД   ОПИС
+  ------------------------  ------  ------------------------------------
+  /api/upload               POST    Завантаження одного або більше PDF
+  /api/merge                POST    Злиття PDF (pikepdf)
+  /api/split                POST    Розділення PDF
+  /api/compress             POST    Стиснення PDF
+  /api/convert              POST    Конвертація (Office→PDF, PDF→DOCX)
+  /api/download/<token>     GET     Завантаження обробленого файлу
+  /api/health               GET     Health-check (для Docker)
+
+  Зберігання файлів:
+  - Тимчасові файли — backend/tmp_uploads/
+  - Автоматичне видалення через 30 хвилин після обробки
+  - Щоденне повне очищення о 20:00
+  - Docker volume tmp_uploads зберігає файли між перезапусками
+
+
+7. DESIGN SYSTEM — "INDIGO DEPTH"
+----------------------------------
+Темна тема за замовчуванням (ːroot = dark). Світла — через [data-theme="light"].
+
+  КОЛЬОРИ
+  -------
+  Акцент (indigo):   #5B6EF5 / темний: #4A5CE0 / світлий: #7B8CFF
+  Успіх (teal):      #34D399 / темний: #10B981
+  Вторинний:         #8b5cf6 (фіолетовий)
+  Фон:               #0F1117
+  Поверхня:          #1A1D27 / #1E2236
+  Межа:              #2E3147
+  Текст:             #F0F2FF / приглушений: #8B91B5
+
+  КОМПОНЕНТИ
+  ----------
+  - Картки: border-radius 18px, верхня смуга-градієнт indigo→teal, 1.5px
+  - Кнопки: градієнт #4A5CE0→#5B6EF5→#7B8CFF, shimmer-ефект при наведенні
+  - Сайдбар: rgba(26,29,39,0.96), активна іконка — indigo-градієнт
+  - Фон: dot-grid із indigo-крапок + ambient glow (indigo + teal + purple)
+  - Логотип: PDF-текст градієнтом #7B8CFF→#5B6EF5→#34D399
+  - Step-бейджі: indigo-коло → teal (виконано)
+  - Рядки іконок у заголовках: вертикальна смуга indigo→teal через ::before
+
+
+8. КОНФІГУРАЦІЯ ТА ОТОЧЕННЯ
+-----------------------------
+  .env змінні (приклад):
+    PORT=80                  — порт Nginx у Docker
+    API_URL=http://backend:5000   — адреса бекенду всередині Docker-мережі
+
+  Docker:
+    - backend: порт 5001 ззовні → 5000 всередині; ліміт памʼяті 12 GB
+    - frontend: Nginx, порт 80 (або ${PORT})
+    - tmpfs /tmp: 15 GB для великих конвертацій
+    - Healthcheck: /api/health кожні 30 секунд
+
+  GitLab CI:
+    - Автоматичний build + push Docker-образів при push у main
+
+
+9. ЛІМІТИ ТА БЕЗПЕКА
+---------------------
+  - Максимальний розмір одного файлу: 500 MB (frontend), 10 GB (backend)
+  - Файли не передаються третім сторонам
+  - Після завантаження файл зберігається лише у tmp_uploads на сервері
+  - Автовидалення гарантує, що файли не накопичуються
+  - CORS: дозволено * (для внутрішнього використання)
+
+
+10. ЗАПУСК (DEV)
+----------------
+  # Frontend
+  cd frontend
+  npm install
+  npm run dev       # Vite dev-сервер на http://localhost:5173
+
+  # Backend
+  cd backend
+  pip install -r requirements.txt
+  python app.py     # Flask на http://localhost:5000
+
+  # Або через Docker
+  docker-compose up --build
+
+  # Або через Makefile
+  make dev
+
+
+==============================================================
+  Кінець опису | PDFCraft
+==============================================================

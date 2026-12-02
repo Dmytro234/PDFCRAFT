@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+ <defs>
+ <linearGradient-g1`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#A5F3FC"/>
+ <stop offset="50%" stop-color="#22D3EE"/>
+ <stop offset="100%" stop-color="#0891B2"/>
+ </linearGradient>
+ <linearGradient-g2`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#6EE7B7"/>
+ <stop offset="100%" stop-color="#059669"/>
+ </linearGradient>
+ <linearGradient-g3`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#FDE68A"/>
+ <stop offset="100%" stop-color="#D97706"/>
+ </linearGradient>
+ <linearGradient-s1`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#0c4a6e"/><stop offset="100%" stop-color="#082f49"/>
+ </linearGradient>
+ <linearGradient-s2`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#065f46"/><stop offset="100%" stop-color="#022c22"/>
+ </linearGradient>
+ <linearGradient-s3`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#78350f"/><stop offset="100%" stop-color="#451a03"/>
+ </linearGradient>
+ </defs>
+ <Doc x="22" y="6" w="26" h="34" fold="7"-g3`}-s3`}/>
+ <Lines x="27" y="16" w="16" count="3" gap="5" opacity="0.40"/>
+ <Doc x="14" y="13" w="26" h="34" fold="7"-g2`}-s2`}/>
+ <Lines x="19" y="23" w="16" count="3" gap="5" opacity="0.40"/>
+ <Doc x="6" y="20" w="26" h="34" fold="7"-g1`}-s1`}/>
+ <Lines x="11" y="30" w="16" count="3" gap="5" opacity="0.55"/>
+ <circle cx="46" cy="46" r="14" fill="rgba(0,0,0,0.25)"/>
+ <circle cx="45" cy="45" r="14" fill="url(#classify-g1)" opacity="0.97"/>
+ <circle cx="45" cy="45" r="14" fill="rgba(255,255,255,0.10)"/>
+ <circle cx="43" cy="43" r="6" stroke="white" stroke-width="2.5" fill="none" opacity="0.95"/>
+ <line x1="47.5" y1="47.5" x2="52" y2="52" stroke="white" stroke-width="2.8"
+ stroke-linecap="round" opacity="0.95"/>
+ <line x1="40.5" y1="42" x2="45.5" y2="42" stroke="white" stroke-width="1.5"
+ stroke-linecap="round" opacity="0.80"/>
+ <line x1="40.5" y1="44.5" x2="44" y2="44.5" stroke="white" stroke-width="1.5"
+ stroke-linecap="round" opacity="0.65"/>
+ </svg>

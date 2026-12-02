@@ -1,0 +1,10 @@
+<svg width="40" height="40" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+ <path d="M8 34 L8 40 L40 40 L40 34" fill="rgba(60,65,160,0.55)" stroke="none"/>
+ <path d="M8 26 L8 34 L40 34 L40 26 L32 26 C32 28.2 30.2 30 28 30 L20 30 C17.8 30 16 28.2 16 26 Z"
+ fill="rgba(99,102,241,0.22)" stroke="#818cf8" stroke-width="1.6" stroke-linejoin="round"/>
+ <line x1="8" y1="26" x2="40" y2="26" stroke="rgba(165,180,252,0.4)" stroke-width="1"/>
+ <line x1="24" y1="22" x2="24" y2="8" stroke="#a5b4fc" stroke-width="2.4" stroke-linecap="round"/>
+ <polyline points="17,15 24,8 31,15" fill="none" stroke="#a5b4fc" stroke-width="2.4"
+ stroke-linecap="round" stroke-linejoin="round"/>
+ <circle cx="24" cy="8" r="2" fill="#c7d2fe" opacity="0.7"/>
+ </svg>

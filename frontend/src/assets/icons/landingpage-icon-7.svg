@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+ <defs>
+ <linearGradient-g`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#99F6E4"/>
+ <stop offset="50%" stop-color="#2DD4BF"/>
+ <stop offset="100%" stop-color="#0D9488"/>
+ </linearGradient>
+ <linearGradient-s`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#0f4c42"/><stop offset="100%" stop-color="#042f2e"/>
+ </linearGradient>
+ </defs>
+ <Doc x="2" y="12" w="24" h="30" fold="6"-g`}-s`}/>
+ <Lines x="6" y="20" w="16" count="3" gap="5"/>
+ <Doc x="38" y="20" w="24" h="30" fold="6"-g`}-s`}/>
+ <Lines x="42" y="28" w="16" count="3" gap="5"/>
+ <path d="M30 22 C34 18 38 20 38 24" stroke="white" stroke-width="2.5"
+ fill="none" stroke-linecap="round" opacity="0.9"/>
+ <path d="M35.5 19.5 L38 24 L33.5 24.5" stroke="white" stroke-width="2.2"
+ fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+ <path d="M34 42 C30 46 26 44 26 40" stroke="white" stroke-width="2.5"
+ fill="none" stroke-linecap="round" opacity="0.9"/>
+ <path d="M28.5 44.5 L26 40 L30.5 39.5" stroke="white" stroke-width="2.2"
+ fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+ </svg>

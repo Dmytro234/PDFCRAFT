@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+ <defs>
+ <linearGradient-g`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#DDD6FE"/>
+ <stop offset="50%" stop-color="#A78BFA"/>
+ <stop offset="100%" stop-color="#7C3AED"/>
+ </linearGradient>
+ <linearGradient-s`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#4c1d95"/><stop offset="100%" stop-color="#2e1065"/>
+ </linearGradient>
+ <linearGradient-badge`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#C4B5FD"/>
+ <stop offset="100%" stop-color="#7C3AED"/>
+ </linearGradient>
+ </defs>
+ <Doc x="4" y="4" w="36" h="46" fold="9"-g`}-s`}/>
+ <Lines x="9" y="16" w="24" count="3" gap="5"/>
+ <rect x="28" y="34" width="32" height="22" rx="5" fill="rgba(0,0,0,0.3)"/>
+ <rect x="27" y="33" width="32" height="22" rx="5" fill="url(#renameid-badge)"/>
+ <rect x="27" y="33" width="32" height="9" rx="5" fill="rgba(255,255,255,0.20)"/>
+ <text x="43" y="48" fontSize="12" fontWeight="800" textAnchor="middle"
+ fill="white" fontFamily="system-ui, sans-serif" letterSpacing="1">ID</text>
+ <circle cx="14" cy="50" r="7" fill="rgba(0,0,0,0.2)"/>
+ <circle cx="14" cy="49" r="7" fill="url(#renameid-g)" opacity="0.9"/>
+ <path d="M11 51.5 L13.5 46.5 L17 50 L12 52.5 Z" fill="white" opacity="0.9"/>
+ <path d="M13.5 46.5 L17 50 L18 47.5 L15 45 Z" fill="rgba(255,255,255,0.6)"/>
+ </svg>

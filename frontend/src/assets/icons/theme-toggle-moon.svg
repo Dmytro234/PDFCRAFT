@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+ <path
+ d="M13.5 4.5A7 7 0 0 0 7 17.5a7 7 0 0 0 9.5-9.5A5 5 0 0 1 13.5 4.5z"
+ fill="#C7D2FE"
+ class="tt-moon-shape"
+ />
+ <circle cx="4.5" cy="5" r="1" fill="#E0E7FF" class="tt-star tt-star-1" />
+ <circle cx="17.5" cy="4.5" r="0.7" fill="#A5B4FC" class="tt-star tt-star-2" />
+ <circle cx="3" cy="13" r="0.7" fill="#C7D2FE" class="tt-star tt-star-3" />
+ <circle cx="19" cy="14" r="1" fill="#E0E7FF" class="tt-star tt-star-4" />
+ <circle cx="9" cy="3" r="0.55" fill="#A5B4FC" class="tt-star tt-star-5" />
+ </svg>

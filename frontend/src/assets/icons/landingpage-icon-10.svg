@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+ <defs>
+ <linearGradient-g`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#FBCFE8"/>
+ <stop offset="50%" stop-color="#F472B6"/>
+ <stop offset="100%" stop-color="#DB2777"/>
+ </linearGradient>
+ <linearGradient-s`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#831843"/><stop offset="100%" stop-color="#4a0728"/>
+ </linearGradient>
+ <linearGradient-pen`} x1="0" y1="0" x2="1" y2="1">
+ <stop offset="0%" stop-color="#FDBA74"/>
+ <stop offset="100%" stop-color="#F97316"/>
+ </linearGradient>
+ </defs>
+ <Doc x="4" y="4" w="38" h="48" fold="9"-g`}-s`}/>
+ <Lines x="9" y="16" w="26" count="4" gap="6"/>
+ <rect x="9" y="34" width="26" height="6" rx="2" fill="rgba(255,255,255,0.28)"/>
+ <g transform="rotate(-42, 46, 34)">
+ <rect x="40" y="18" width="12" height="32" rx="3" fill="rgba(0,0,0,0.2)"/>
+ <rect x="39" y="17" width="12" height="32" rx="3" fill="url(#edit-pen)"/>
+ <rect x="39" y="17" width="12" height="9" rx="3" fill="rgba(255,255,255,0.30)"/>
+ <rect x="39" y="41" width="12" height="8" rx="2" fill="rgba(30,30,50,0.45)"/>
+ <path d="M39 48 L45 54 L51 48" fill="#FBCFE8"/>
+ <circle cx="45" cy="55" r="2.2" fill="#831843"/>
+ </g>
+ </svg>

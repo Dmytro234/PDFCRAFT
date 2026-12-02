@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="uk" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>PDFCraft — Інструкція користувача</title>
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg"/>
+<style>
+:root {
+  --bg: #0F1117;
+  --bg-grad: radial-gradient(ellipse 50% 35% at 8% 0%, rgba(59,60,180,0.25) 0%, transparent 60%), radial-gradient(ellipse 55% 40% at 100% 15%, rgba(34,197,94,0.14) 0%, transparent 65%), #0F1117;
+  --text: #F9FAFB;
+  --text-muted: #9CA3AF;
+  --card-bg: #1A1D24;
+  --pill-bg: #181B22;
+  --pill-border: #2A2E38;
+  --border: #2D313D;
+  --shot-bg: #12141b;
+  --shot-border: #333846;
+  --accent: #4ADE80;
+  --footer-muted: #6B7280;
+  --num-color: rgba(255,255,255,0.045);
+}
+:root[data-theme="light"] {
+  --bg: #F5F7FA;
+  --bg-grad: radial-gradient(ellipse 50% 35% at 8% 0%, rgba(99,102,241,0.07) 0%, transparent 60%), radial-gradient(ellipse 55% 40% at 100% 15%, rgba(34,197,94,0.08) 0%, transparent 65%), #F5F7FA;
+  --text: #0F1117;
+  --text-muted: #4B5563;
+  --card-bg: #FFFFFF;
+  --pill-bg: #FFFFFF;
+  --pill-border: #E5E7EB;
+  --border: #E5E7EB;
+  --shot-bg: #FFFFFF;
+  --shot-border: #E2E5EA;
+  --accent: #16A34A;
+  --footer-muted: #9CA3AF;
+  --num-color: rgba(15,17,23,0.035);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--bg-grad); color: var(--text);
+  font-family: 'Segoe UI', 'Inter', -apple-system, Arial, sans-serif;
+  transition: background 0.2s, color 0.2s;
+}
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+h1, h2 { font-weight: 800; margin: 0 0 10px; }
+.lead { color: var(--text-muted); line-height: 1.6; margin: 0; font-size: clamp(13px, 1.4vw, 15px); }
+
+/* ── Top bar ── */
+.topbar {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--bg); border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(6px);
+}
+.topbar-inner {
+  max-width: 1280px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between;
+  padding: 12px clamp(16px, 3vw, 40px);
+}
+.brand { display: flex; align-items: center; gap: 8px; }
+.brand-logo { width: 30px; height: 30px; }
+.brand-name { font-size: 18px; font-weight: 800; }
+.brand-pdf { color: var(--accent); }
+.topbar-actions { display: flex; align-items: center; gap: 12px; }
+.back-btn {
+  display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 600;
+  padding: 7px 13px; border-radius: 9999px; border: 1px solid var(--pill-border);
+  background: var(--pill-bg); color: var(--text-muted); transition: all 0.15s; white-space: nowrap;
+}
+.back-btn:hover { border-color: var(--accent); color: var(--text); }
+.theme-toggle {
+  width: 42px; height: 24px; border-radius: 9999px; border: 1px solid var(--border);
+  background: var(--card-bg); cursor: pointer; position: relative; padding: 2px;
+}
+.theme-toggle-dot {
+  display:block; width: 18px; height: 18px; border-radius: 50%; background: var(--accent);
+  transition: transform 0.2s;
+}
+:root[data-theme="light"] .theme-toggle-dot { transform: translateX(18px); }
+
+.navstrip {
+  max-width: 1280px; margin: 0 auto; display: flex; gap: 6px; overflow-x: auto;
+  padding: 0 clamp(16px, 3vw, 40px) 12px; scrollbar-width: thin;
+}
+.navpill {
+  font-size: 12px; font-weight: 600; padding: 6px 13px; border-radius: 9999px;
+  border: 1px solid var(--pill-border); background: var(--pill-bg); color: var(--text-muted);
+  white-space: nowrap; flex-shrink: 0; transition: all 0.15s;
+}
+.navpill.active { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--text); font-weight: 700; }
+
+/* ── Hero ── */
+.hero {
+  max-width: 900px; margin: 0 auto; text-align: center;
+  padding: clamp(50px, 8vw, 100px) 24px clamp(40px, 6vw, 70px);
+}
+.hero-logo { width: clamp(90px, 14vw, 170px); height: auto; margin: 0 auto 18px; filter: drop-shadow(0 14px 40px rgba(34,197,94,0.28)); }
+.hero-tag { letter-spacing: 4px; font-size: 12px; font-weight: 700; color: var(--text-muted); margin-bottom: 10px; }
+.hero-title { font-size: clamp(36px, 6vw, 56px); letter-spacing: -0.02em; margin-bottom: 6px; }
+.hero-h2 { font-size: clamp(18px, 2.4vw, 23px); font-weight: 500; margin-bottom: 16px; }
+.hero-sub { color: var(--text-muted); font-size: clamp(13px, 1.6vw, 15px); line-height: 1.6; max-width: 640px; margin: 0 auto 26px; }
+.cta {
+  display: inline-block; padding: 12px 28px; border-radius: 9999px; font-weight: 700; font-size: 14px;
+  background: var(--accent); color: #0F1117;
+}
+.brand-craft { color: var(--text); }
+
+/* ── Overview ── */
+main { max-width: 1280px; margin: 0 auto; padding: 0 clamp(16px, 3vw, 40px) 40px; }
+.overview { padding: 20px 0 50px; border-bottom: 1px solid var(--border); }
+.overview h2 { font-size: clamp(22px, 3vw, 28px); }
+.stats-row { display: flex; flex-wrap: wrap; gap: 14px; margin: 22px 0; }
+.stat { flex: 1 1 200px; background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; }
+.stat-num { font-size: 28px; font-weight: 800; color: var(--accent); line-height: 1; }
+.stat-label { font-size: 12.5px; font-weight: 700; margin-top: 4px; }
+.stat-desc { font-size: 11.5px; color: var(--text-muted); margin-top: 3px; line-height: 1.4; }
+.home-shot-row { display: flex; flex-wrap: wrap; gap: 22px; align-items: stretch; }
+.shot-frame--home { flex: 1 1 420px; }
+.home-note { flex: 1 1 300px; background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; }
+.home-note-title { font-weight: 700; font-size: 14px; margin-bottom: 8px; color: var(--accent); }
+.home-note p { font-size: 13px; color: var(--text-muted); line-height: 1.55; margin: 0; }
+
+/* ── Tool sections ── */
+.tool-section {
+  position: relative; padding: 56px 0; border-bottom: 1px solid var(--border); overflow: hidden;
+  scroll-margin-top: 110px;
+}
+.tool-section:last-of-type { border-bottom: none; }
+.tool-num {
+  position: absolute; right: 0; top: -4px; font-size: clamp(60px, 12vw, 160px); font-weight: 900;
+  line-height: 1; color: var(--num-color); z-index: 0; user-select: none; pointer-events: none;
+}
+.tool-header { position: relative; z-index: 1; display: flex; align-items: center; gap: 18px; margin-bottom: 20px; padding-bottom: 16px; border-bottom: 2px solid var(--border); flex-wrap: wrap; }
+.tool-icon-big { width: clamp(48px, 6vw, 68px); height: clamp(48px, 6vw, 68px); flex-shrink: 0; }
+.tool-header h2 { font-size: clamp(20px, 2.6vw, 27px); }
+
+.tool-body { position: relative; z-index: 1; display: flex; gap: 34px; align-items: flex-start; flex-wrap: wrap; }
+.tool-steps { flex: 1 1 380px; min-width: 280px; }
+.shot-frame {
+  flex: 1 1 420px; min-width: 280px; background: var(--shot-bg); border: 1px solid var(--shot-border);
+  border-radius: 16px; padding: 12px; box-shadow: 0 20px 50px -18px rgba(0,0,0,0.35);
+  display: flex; align-items: center; justify-content: center;
+}
+.shot-frame img { border-radius: 8px; width: 100%; height: auto; }
+
+ol.steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+ol.steps li { display: flex; gap: 13px; align-items: flex-start; }
+.step-num {
+  flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; color: #0F1117; font-weight: 800;
+  font-size: 12px; display: flex; align-items: center; justify-content: center; margin-top: 1px;
+}
+.step-title { font-size: 14.5px; font-weight: 700; margin-bottom: 2px; }
+.step-desc { font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+
+.tip {
+  margin-top: 18px; padding: 11px 13px; border-left: 3px solid; background: var(--card-bg);
+  border-radius: 0 10px 10px 0; display: flex; gap: 8px; align-items: flex-start; font-size: 12.5px;
+  color: var(--text-muted); line-height: 1.45;
+}
+.tip-icon { flex-shrink: 0; color: var(--accent); font-weight: 800; }
+
+/* ── Hotkeys ── */
+.hotkeys-grid { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 6px; }
+.hk-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; }
+.hk-card h3 { font-size: 13px; margin: 0 0 10px; color: var(--accent); }
+.hk-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--border); }
+.hk-row:last-child { border-bottom: none; }
+.hk-desc { font-size: 12.5px; color: var(--text-muted); }
+.hk-keys { display: flex; align-items: center; gap: 3px; flex-shrink: 0; }
+.hk-kbd { font-family: inherit; font-size: 11px; font-weight: 700; padding: 3px 7px; border-radius: 6px; border: 1px solid var(--pill-border); background: var(--pill-bg); color: var(--text); }
+.hk-plus { color: var(--text-muted); font-size: 10.5px; }
+
+/* ── Closing ── */
+.closing { text-align: center; padding: 60px 0; }
+.closing-logo { width: 90px; margin: 0 auto 6px; }
+.closing h2 { font-size: clamp(24px, 3vw, 30px); }
+.closing .lead { max-width: 680px; margin: 0 auto 22px; }
+.end-grid { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; max-width: 800px; margin: 0 auto 26px; }
+.endpill { font-size: 12px; font-weight: 600; padding: 7px 14px; border-radius: 9999px; border: 1px solid; background: var(--card-bg); }
+
+.sitefooter {
+  text-align: center; padding: 22px; font-size: 12px; color: var(--footer-muted);
+  border-top: 1px solid var(--border);
+}
+.sep { margin: 0 6px; opacity: 0.5; }
+
+/* ── Responsive breakpoints ── */
+@media (max-width: 900px) {
+  .tool-body { gap: 24px; }
+}
+@media (max-width: 640px) {
+  .navstrip { gap: 5px; }
+  .navpill { font-size: 11px; padding: 5px 11px; }
+  .tool-header { gap: 12px; }
+  .stats-row { gap: 10px; }
+  .stat { flex-basis: calc(50% - 10px); }
+  .back-btn span { display: none; }
+  .back-btn { padding: 8px; }
+}
+@media (min-width: 1600px) {
+  main, .topbar-inner, .navstrip { max-width: 1480px; }
+  .hero { max-width: 1000px; }
+}
+</style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <img src="assets/icons/logo.svg" alt="PDFCraft" class="logo-badge brand-logo"/>
+        <span class="brand-name"><span class="brand-pdf">PDF</span><span class="brand-craft">Craft</span></span>
+      </a>
+      <div class="topbar-actions">
+        <a class="back-btn" href="/" title="Повернутись до застосунку PDFCraft">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M19 12H5M11 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>До PDFCraft</span>
+        </a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Перемкнути тему" type="button">
+          <span class="theme-toggle-dot"></span>
+        </button>
+      </div>
+    </div>
+    <nav class="navstrip" id="navstrip"><a class="navpill" data-key="home" href="#tool-home">Головна</a><a class="navpill" data-key="merge" href="#tool-merge">Об'єднати</a><a class="navpill" data-key="split" href="#tool-split">Розбити</a><a class="navpill" data-key="pages" href="#tool-pages">Сторінки</a><a class="navpill" data-key="compress" href="#tool-compress">Стиснути</a><a class="navpill" data-key="converter" href="#tool-converter">Конвертер</a><a class="navpill" data-key="eml2pdf" href="#tool-eml2pdf">EML</a><a class="navpill" data-key="pagenums" href="#tool-pagenums">Нумерація</a><a class="navpill" data-key="edit" href="#tool-edit">Редактор</a><a class="navpill" data-key="search" href="#tool-search">Пошук</a><a class="navpill" data-key="renameid" href="#tool-renameid">ID</a><a class="navpill" data-key="attach" href="#tool-attach">+Файл</a><a class="navpill" data-key="enhance" href="#tool-enhance">Покращення</a><a class="navpill" data-key="classify" href="#tool-classify">Класифікація</a><a class="navpill" data-key="protect" href="#tool-protect">Захист</a><a class="navpill" data-key="hotkeys" href="#tool-hotkeys">Клавіші</a></nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <img src="assets/icons/logo.svg" alt="PDFCraft" class="logo-badge hero-logo"/>
+      <h1 class="hero-title"><span class="brand-pdf">PDF</span><span class="brand-craft">Craft</span></h1>
+      <div class="hero-h2">Інструкція користувача</div>
+      <p class="hero-sub">Веб-інструмент для роботи з PDF: об'єднання, розділення, стиснення, конвертація,
+      нумерація, редагування, пошук та ще 8 інструментів — усе в браузері, без встановлення програм.</p>
+      <a class="cta" href="#tool-home">Почати перегляд ↓</a>
+    </section>
+
+    <section class="overview" id="tool-home">
+      <h2>Що таке PDFCraft</h2>
+      <p class="lead" style="max-width:720px">PDFCraft — онлайн-сервіс для роботи з PDF: об'єднання, розбиття, стиснення, конвертація,
+      редагування, нумерація, пошук тексту, класифікація, захист паролем і покращення якості —
+      усе через веб-інтерфейс, без встановлення програм. Усі 14 інструментів доступні з бічної
+      панелі зліва в застосунку; натискання на будь-яку назву в навігації цієї інструкції
+      одразу відкриває відповідний розділ.</p>
+      <div class="stats-row"><div class="stat"><div class="stat-num">14</div><div class="stat-label">інструментів</div><div class="stat-desc">усі операції з PDF в одному застосунку</div></div><div class="stat"><div class="stat-num">300</div><div class="stat-label">файлів</div><div class="stat-desc">можна завантажити одночасно за сесію</div></div><div class="stat"><div class="stat-num">1500</div><div class="stat-label">МБ</div><div class="stat-desc">ліміт пам'яті на одну сесію роботи</div></div><div class="stat"><div class="stat-num">0</div><div class="stat-label">на сервері</div><div class="stat-desc">файли не зберігаються після закриття вкладки</div></div></div>
+      <div class="home-shot-row">
+        <div class="shot-frame shot-frame--home">
+          <img class="shot" data-dark="assets/screens/dark_home.jpg" data-light="assets/screens/light_home.jpg" src="assets/screens/dark_home.jpg" alt="Головна сторінка PDFCraft"/>
+        </div>
+        <div class="home-note">
+          <div class="home-note-title">Перехід між інструментами без втрати файлу</div>
+          <p>Якщо ви обробили файл в одному інструменті (наприклад, стиснули PDF) і переходите до
+          іншого (наприклад, хочете додати нумерацію сторінок), застосунок запропонує продовжити
+          роботу саме з результатом попередньої обробки — або почати з нуля. Це зручно для
+          послідовних ланцюжків дій: об'єднати → пронумерувати → захистити паролем.</p>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="tool-section" id="tool-merge">
+      <div class="tool-num" aria-hidden="true">01</div>
+      <div class="tool-header">
+        <img class="tool-icon-big" src="assets/icons/icon_00.png" alt=""/>
+        <div>
+          <h2>Об'єднати PDF</h2>
+          <p class="lead">Склеює кілька документів у один файл із потрібним порядком сторінок — зручно, коли потрібно зібрати договір, додатки та підписи в один PDF для надсилання.</p>
+        </div>
+      </div>
+      <div class="tool-body">
+        <div class="tool-steps">
+          <ol class="steps"><li><span class="step-num" style="background:#34D399">1</span>
+            <div><div class="step-title">Завантажте файли</div><div class="step-desc">Перетягніть один або кілька файлів у зону завантаження, або натисніть «Вибрати файли» і оберіть їх у провіднику. Порядок завантаження поки не важливий — його можна змінити на наступному кроці.</div></div></li><li><span class="step-num" style="background:#34D399">2</span>
+            <div><div class="step-title">Оберіть режим об'єднання</div><div class="step-desc">«Весь файл» додає кожен документ цілком. «Вибрати сторінки» дозволяє вручну відзначити лише потрібні сторінки з кожного файлу — зайве просто не потрапить у результат.</div></div></li><li><span class="step-num" style="background:#34D399">3</span>
+            <div><div class="step-title">Впорядкуйте перетягуванням</div><div class="step-desc">Перетягніть картки файлів (або окремих сторінок) мишею, щоб виставити їх у тому порядку, в якому вони мають опинитися в фінальному документі.</div></div></li><li><span class="step-num" style="background:#34D399">4</span>
+            <div><div class="step-title">Назвіть майбутній файл</div><div class="step-desc">Введіть назву результату — за замовчуванням пропонується осмислена назва, яку завжди можна змінити.</div></div></li><li><span class="step-num" style="background:#34D399">5</span>
+            <div><div class="step-title">Натисніть «Об'єднати PDF»</div><div class="step-desc">Обробка відбувається одразу, після чого можна завантажити готовий файл або перейти до наступного інструменту з цим самим результатом.</div></div></li></ol>
+          <div class="tip" style="border-color:#34D399"><span class="tip-icon">✓</span><span>Файли інших форматів (Word, зображення тощо) автоматично конвертуються в PDF перед об'єднанням — не обов'язково конвертувати їх заздалегідь вручну.</span></div>
+        </div>
+        <div class="shot-frame">
+          <img class="shot" data-dark="assets/screens/dark_merge.jpg" data-light="assets/screens/light_merge.jpg" src="assets/screens/dark_merge.jpg" alt="Об'єднати PDF"/>
+        </div>
+      </div>
+    </section>
+    <section class="tool-section" id="tool-split">
+      <div class="tool-num" aria-hidden="true">02</div>
+      <div class="tool-header">
+        <img class="tool-icon-big" src="assets/icons/icon_01.png" alt=""/>
+        <div>
+          <h2>Розбити PDF</h2>
+          <p class="lead">Розділяє один PDF на кілька окремих файлів — за фіксованою кількістю сторінок, за кількістю частин або за довільними діапазонами, які ви вкажете самі.</p>
+        </div>
+      </div>
+      <div class="tool-body">
+        <div class="tool-steps">
+          <ol class="steps"><li><span class="step-num" style="background:#F87171">1</span>
+            <div><div class="step-title">Завантажте файл</div><div class="step-desc">Оберіть PDF, який потрібно розділити на частини.</div></div></li><li><span class="step-num" style="background:#F87171">2</span>
+            <div><div class="step-title">Оберіть режим розбиття</div><div class="step-desc">«По сторінках» — кожні N сторінок стають окремим файлом. «По кількості частин» — документ ділиться порівну на вказану кількість файлів. «Вручну (діапазони)» — самостійно вкажіть діапазони на кшталт «1-3», «4-10», «11».</div></div></li><li><span class="step-num" style="background:#F87171">3</span>
+            <div><div class="step-title">Додайте титульний додаток (за потреби)</div><div class="step-desc">Можна долучити один і той самий PDF-файл (наприклад, обкладинку чи супровідний лист) до кожної отриманої частини.</div></div></li><li><span class="step-num" style="background:#F87171">4</span>
+            <div><div class="step-title">Натисніть «Розділити PDF»</div><div class="step-desc">Застосунок одразу створить усі частини та покаже прев'ю кожної з них.</div></div></li><li><span class="step-num" style="background:#F87171">5</span>
+            <div><div class="step-title">Завантажте результат</div><div class="step-desc">Скачайте частини окремо або одним кліком отримайте ZIP-архів з усіма файлами одразу.</div></div></li></ol>
+          
+        </div>
+        <div class="shot-frame">
+          <img class="shot" data-dark="assets/screens/dark_split.jpg" data-light="assets/screens/light_split.jpg" src="assets/screens/dark_split.jpg" alt="Розбити PDF"/>
+        </div>
+      </div>
+    </section>
+    <section class="tool-section" id="tool-pages">
+      <div class="tool-num" aria-hidden="true">03</div>
+      <div class="tool-header">
+        <img class="tool-icon-big" src="assets/icons/icon_02.png" alt=""/>
+        <div>
+          <h2>Вибрати сторінки</h2>
+          <p class="lead">Дозволяє прибрати з документа зайві сторінки або, навпаки, залишити лише потрібні — без розбиття на окремі файли.</p>
+        </div>
+      </div>
+      <div class="tool-body">
+        <div class="tool-steps">
+          <ol class="steps"><li><span class="step-num" style="background:#38BDF8">1</span>
+            <div><div class="step-title">Завантажте файл</div><div class="step-desc">Оберіть PDF, з якого потрібно прибрати частину сторінок.</div></div></li><li><span class="step-num" style="background:#38BDF8">2</span>
+            <div><div class="step-title">Позначте потрібні сторінки</div><div class="step-desc">У прев'ю кожної сторінки клікніть, щоб залишити або виключити її — обрані сторінки одразу видно у підсумковому списку.</div></div></li><li><span class="step-num" style="background:#38BDF8">3</span>
+            <div><div class="step-title">Збережіть результат</div><div class="step-desc">Новий файл міститиме лише ті сторінки, які ви залишили, у тому самому порядку.</div></div></li></ol>
+          
+        </div>
+        <div class="shot-frame">
+          <img class="shot" data-dark="assets/screens/dark_pages.jpg" data-light="assets/screens/light_pages.jpg" src="assets/screens/dark_pages.jpg" alt="Вибрати сторінки"/>
+        </div>
+      </div>
+    </section>
+    <section class="tool-section" id="tool-compress">
+      <div class="tool-num" aria-hidden="true">04</div>
+      <div class="tool-header">
+        <img class="tool-icon-big" src="assets/icons/icon_05.png" alt=""/>
+        <div>
+          <h2>Стиснути PDF</h2>
+          <p class="lead">Зменшує розмір файлу за рахунок оптимізації зображень усередині документа — корисно перед надсиланням поштою або завантаженням на сайт з обмеженням розміру.</p>
+        </div>
+      </div>
+      <div class="tool-body">
+        <div class="tool-steps">
+          <ol class="steps"><li><span class="step-num" style="background:#FB923C">1</span>
+            <div><div class="step-title">Завантажте файли</div><div class="step-desc">Можна завантажити відразу кілька PDF — кожен обробиться незалежно від інших, зі своїми налаштуваннями.</div></div></li><li><span class="step-num" style="background:#FB923C">2</span>
+            <div><div class="step-title">Оберіть рівень стиснення</div><div class="step-desc">«Низьке» зберігає максимальну якість і майже не зменшує розмір — підходить для документів з дрібним текстом. «Середнє» (рекомендовано) дає оптимальний баланс якості й розміру для більшості випадків. «Максимальне» стискає сильніше за рахунок помітнішої втрати якості зображень. Є й «Власний %» — щоб задати точний цільовий відсоток вручну.</div></div></li><li><span class="step-num" style="background:#FB923C">3</span>
+            <div><div class="step-title">Натисніть «Стиснути PDF»</div><div class="step-desc">Обробка відбувається прямо в браузері, без завантаження файлу на сервер.</div></div></li><li><span class="step-num" style="background:#FB923C">4</span>
+            <div><div class="step-title">Порівняйте результат</div><div class="step-desc">Застосунок покаже розмір «до» і «після» та відсоток зменшення — можна одразу завантажити файл або спробувати інший рівень стиснення.</div></div></li></ol>
+          <div class="tip" style="border-color:#FB923C"><span class="tip-icon">✓</span><span>Якщо один із завантажених файлів вже був стиснутий раніше, повторна обробка торкнеться лише нових або незавершених файлів.</span></div>
+        </div>
+        <div class="shot-frame">
+          <img class="shot" data-dark="assets/screens/dark_compress.jpg" data-light="assets/screens/light_compress.jpg" src="assets/screens/dark_compress.jpg" alt="Стиснути PDF"/>
+        </div>
+      </div>
+    </section>
+    <section class="tool-section" id="tool-converter">
+      <div class="tool-num" aria-hidden="true">05</div>
+      <div class="tool-header">
+        <img class="tool-icon-big" src="assets/icons/icon_06.png" alt=""/>
+        <div>
+          <h2>Конвертер</h2>
+          <p class="lead">Двосторонній конвертер: перетворює популярні формати документів у PDF, а також розкладає готовий PDF назад у редаговані формати.</p>
+        </div>
+      </div>
+      <div class="tool-body">
+        <div class="tool-steps">
+          <ol class="steps"><li><span class="step-num" style="background:#2DD4BF">1</span>
+            <div><div class="step-title">Оберіть напрямок конвертації</div><div class="step-desc">Вкладка «В PDF» приймає Word, Excel, зображення, HTML та EML-листи. Вкладка «PDF →» перетворює готовий PDF на DOCX, XLSX, TXT або HTML.</div></div></li><li><span class="step-num" style="background:#2DD4BF">2</span>
+            <div><div class="step-title">Завантажте вихідні файли</div><div class="step-desc">Формат файлів має відповідати обраному напрямку конвертації.</div></div></li><li><span class="step-num" style="background:#2DD4BF">3</span>
+            <div><div class="step-title">Оберіть формат результату</div><div class="step-desc">Для напрямку «PDF →» додатково потрібно вказати, у який саме формат конвертувати.</div></div></li><li><span class="step-num" style="background:#2DD4BF">4</span>
+            <div><div class="step-title">Запустіть конвертацію</div><div class="step-desc">Натисніть кнопку конвертації і дочекайтесь обробки, після чого завантажте готові файли.</div></div></li></ol>
+          <div class="tip" style="border-color:#2DD4BF"><span class="tip-icon">✓</span><span>У режимі «PDF → XLSX» працює AI-розпізнавання таблиць — це особливо корисно для сканованих таблиць і фінансових звітів, де звичайне копіювання тексту не зберігає структуру.</span></div>
+        </div>
+        <div class="shot-frame">
+          <img class="shot" data-dark="assets/screens/dark_converter.jpg" data-light="assets/screens/light_converter.jpg" src="assets/screens/dark_converter.jpg" alt="Конвертер"/>
+        </div>
+      </div>
+    </section>
+    <section class="tool-section" id="tool-eml2pdf">
+      <div class="tool-num" aria-hidden="true">06</div>
+      <div class="tool-header">
+        <img class="tool-icon-big" src="assets/icons/icon_07.png" alt=""/>
+        <div>
+          <h2>EML → PDF</h2>
+          <p class="lead">Перетворює файли листів електронної пошти (.eml) на зручні для друку та архівування PDF-документи, зберігаючи все важливе з оригінального листа.</p>
+        </div>
+      </div>
+      <div class="tool-body">
+        <div class="tool-steps">
+          <ol class="steps"><li><span class="step-num" style="background:#38BDF8">1</span>
+            <div><div class="step-title">Завантажте .eml файли</div><div class="step-desc">Можна завантажити один лист або одразу кілька для пакетної обробки.</div></div></li><li><span class="step-num" style="background:#38BDF8">2</span>
+            <div><div class="step-title">Перевірте вміст</div><div class="step-desc">PDFCraft переносить у PDF текст листа, заголовки (від кого, кому, тема, дата) і додає вкладення, якщо вони були в оригінальному листі.</div></div></li><li><span class="step-num" style="background:#38BDF8">3</span>
+            <div><div class="step-title">Об'єднайте за потреби</div><div class="step-desc">Кілька листів можна зібрати в один підсумковий PDF-документ — зручно для архіву переписки за темою.</div></div></li><li><span class="step-num" style="background:#38BDF8">4</span>
+            <div><div class="step-title">Завантажте готовий файл</div><div class="step-desc">Результат одразу доступний для перегляду та завантаження.</div></div></li></ol>
+          
+        </div>
+        <div class="shot-frame">
+          <img class="shot" data-dark="assets/screens/dark_eml2pdf.jpg" data-light="assets/screens/light_eml2pdf.jpg" src="assets/screens/dark_eml2pdf.jpg" alt="EML → PDF"/>
+        </div>
+      </div>
+    </section>
+    <section class="tool-section" id="tool-pagenums">
+      <div class="tool-num" aria-hidden="true">07</div>
+      <div class="tool-header">
+        <img class="tool-icon-big" src="assets/icons/icon_08.png" alt=""/>
+        <div>
+          <h2>Нумерація сторінок</h2>
+          <p class="lead">Додає номери на кожну сторінку документа з повним контролем над позицією, форматом і зовнішнім виглядом тексту.</p>
+        </div>
+      </div>
+      <div class="tool-body">
+        <div class="tool-steps">
+          <ol class="steps"><li><span class="step-num" style="background:#FBBF24">1</span>
+            <div><div class="step-title">Завантажте файл</div><div class="step-desc">Одразу праворуч з'явиться живе прев'ю з поточними налаштуваннями нумерації.</div></div></li><li><span class="step-num" style="background:#FBBF24">2</span>
+            <div><div class="step-title">Оберіть позицію номера</div><div class="step-desc">Доступно 9 варіантів розташування: усі кути сторінки, центр чи краї зверху й знизу.</div></div></li><li><span class="step-num" style="background:#FBBF24">3</span>
+            <div><div class="step-title">Налаштуйте зовнішній вигляд</div><div class="step-desc">Виберіть шрифт, розмір і колір тексту номера, щоб він добре поєднувався з дизайном документа.</div></div></li><li><span class="step-num" style="background:#FBBF24">4</span>
+            <div><div class="step-title">Оберіть формат нумерації</div><div class="step-desc">«1» — просто число; «1/N» — номер сторінки разом із загальною кількістю; «Стор. 1» — з підписом; «-1-» — у тире.</div></div></li><li><span class="step-num" style="background:#FBBF24">5</span>
+            <div><div class="step-title">Перевірте та збережіть</div><div class="step-desc">Уточніть стартовий номер чи діапазон сторінок за потреби, перегляньте результат у вкладці «Результат» і завантажте файл.</div></div></li></ol>
+          
+        </div>
+        <div class="shot-frame">
+          <img class="shot" data-dark="assets/screens/dark_pagenums.jpg" data-light="assets/screens/light_pagenums.jpg" src="assets/screens/dark_pagenums.jpg" alt="Нумерація сторінок"/>
+        </div>
+      </div>
+    </section>
+    <section class="tool-section" id="tool-edit">
+      <div class="tool-num" aria-hidden="true">08</div>
+      <div class="tool-header">
+        <img class="tool-icon-big" src="assets/icons/icon_09.png" alt=""/>
+        <div>
+          <h2>Редактор PDF</h2>
+          <p class="lead">Повноцінний візуальний редактор прямо в браузері — малюйте, виділяйте, додавайте текст і зображення на будь-якій сторінці документа.</p>
+        </div>
+      </div>
+      <div class="tool-body">
+        <div class="tool-steps">
+          <ol class="steps"><li><span class="step-num" style="background:#F472B6">1</span>
+            <div><div class="step-title">Завантажте PDF</div><div class="step-desc">Усі сторінки документа з'являться мініатюрами в лівій панелі для швидкого переходу між ними.</div></div></li><li><span class="step-num" style="background:#F472B6">2</span>
+            <div><div class="step-title">Оберіть інструмент</div><div class="step-desc">На панелі доступні: рука (переміщення й масштабування), олівець для довільного малювання, прямокутник, еліпс, лінія, стрілка, текстовий блок і вставка зображення.</div></div></li><li><span class="step-num" style="background:#F472B6">3</span>
+            <div><div class="step-title">Додайте потрібні елементи</div><div class="step-desc">Малюйте чи розміщуйте елементи прямо на сторінці — кожен можна перемістити, змінити розмір або колір після додавання.</div></div></li><li><span class="step-num" style="background:#F472B6">4</span>
+            <div><div class="step-title">Впорядкуйте сторінки</div><div class="step-desc">За потреби перетягуванням змініть порядок сторінок або поверніть будь-яку з них на 90°.</div></div></li><li><span class="step-num" style="background:#F472B6">5</span>
+            <div><div class="step-title">Збережіть результат</div><div class="step-desc">Готовий файл з усіма правками одразу доступний для завантаження.</div></div></li></ol>
+          
+        </div>
+        <div class="shot-frame">
+          <img class="shot" data-dark="assets/screens/dark_edit.jpg" data-light="assets/screens/light_edit.jpg" src="assets/screens/dark_edit.jpg" alt="Редактор PDF"/>
+        </div>
+      </div>
+    </section>
+    <section class="tool-section" id="tool-search">
+      <div class="tool-num" aria-hidden="true">09</div>
+      <div class="tool-header">
+        <img class="tool-icon-big" src="assets/icons/icon_10.png" alt=""/>
+        <div>
+          <h2>Пошук у PDF</h2>
+          <p class="lead">Шукає задане слово чи фразу одночасно в кількох завантажених документах, включно з відсканованими сторінками завдяки вбудованому OCR.</p>
+        </div>
+      </div>
+      <div class="tool-body">
+        <div class="tool-steps">
+          <ol class="steps"><li><span class="step-num" style="background:#818CF8">1</span>
+            <div><div class="step-title">Завантажте файли</div><div class="step-desc">Можна перевірити один документ або одразу цілу папку файлів за один пошук.</div></div></li><li><span class="step-num" style="background:#818CF8">2</span>
+            <div><div class="step-title">Введіть запит</div><div class="step-desc">Впишіть слово або фразу, яку потрібно знайти, у поле пошуку.</div></div></li><li><span class="step-num" style="background:#818CF8">3</span>
+            <div><div class="step-title">Налаштуйте параметри</div><div class="step-desc">Увімкніть «З урахуванням регістру», якщо важлива точна відповідність великих/малих літер, або «OCR для сканованих», щоб шукати текст навіть у зображеннях без текстового шару.</div></div></li><li><span class="step-num" style="background:#818CF8">4</span>
+            <div><div class="step-title">Натисніть «Знайти»</div><div class="step-desc">PDFCraft покаже перелік усіх файлів і конкретних сторінок, де зустрічається запит, з коротким контекстом навколо кожного збігу.</div></div></li></ol>
+          
+        </div>
+        <div class="shot-frame">
+          <img class="shot" data-dark="assets/screens/dark_search.jpg" data-light="assets/screens/light_search.jpg" src="assets/screens/dark_search.jpg" alt="Пошук у PDF"/>
+        </div>
+      </div>
+    </section>
+    <section class="tool-section" id="tool-renameid">
+      <div class="tool-num" aria-hidden="true">10</div>
+      <div class="tool-header">
+        <img class="tool-icon-big" src="assets/icons/icon_03.png" alt=""/>
+        <div>
+          <h2>Перейменувати / ID</h2>
+          <p class="lead">Масово перейменовує файли та додає до їхніх назв унікальні ідентифікатори — зручно для упорядкування великих партій документів за єдиним стандартом.</p>
+        </div>
+      </div>
+      <div class="tool-body">
+        <div class="tool-steps">
+          <ol class="steps"><li><span class="step-num" style="background:#A78BFA">1</span>
+            <div><div class="step-title">Завантажте файли</div><div class="step-desc">Додайте всі документи, назви яких потрібно змінити за один прохід.</div></div></li><li><span class="step-num" style="background:#A78BFA">2</span>
+            <div><div class="step-title">Оберіть режим перейменування</div><div class="step-desc">«Додати ID до назви» лишає оригінальну назву і додає ідентифікатор. «Замінити назву повністю» задає нову назву з нуля. «Обрізати назву» прибирає зайву частину тексту.</div></div></li><li><span class="step-num" style="background:#A78BFA">3</span>
+            <div><div class="step-title">Введіть ID та налаштуйте формат</div><div class="step-desc">Можна вказати один ID для всіх файлів або кілька — через пробіл чи кому. Оберіть, чи додавати його на початок або в кінець назви, і який роздільник використовувати.</div></div></li><li><span class="step-num" style="background:#A78BFA">4</span>
+            <div><div class="step-title">Перевірте результат</div><div class="step-desc">Блок «було → стало» показує, як саме зміниться назва кожного файлу, ще до збереження.</div></div></li><li><span class="step-num" style="background:#A78BFA">5</span>
+            <div><div class="step-title">Завантажте файли</div><div class="step-desc">Результат можна забрати по одному файлу, всі одразу або одним ZIP-архівом.</div></div></li></ol>
+          
+        </div>
+        <div class="shot-frame">
+          <img class="shot" data-dark="assets/screens/dark_renameid.jpg" data-light="assets/screens/light_renameid.jpg" src="assets/screens/dark_renameid.jpg" alt="Перейменувати / ID"/>
+        </div>
+      </div>
+    </section>
+    <section class="tool-section" id="tool-attach">
+      <div class="tool-num" aria-hidden="true">11</div>
+      <div class="tool-header">
+        <img class="tool-icon-big" src="assets/icons/icon_04.png" alt=""/>
+        <div>
+          <h2>Додати файл до кожного</h2>
+          <p class="lead">Автоматично долучає один спільний файл — наприклад, титульну сторінку, підпис чи водяний знак — до кожного з кількох документів одночасно.</p>
+        </div>
+      </div>
+      <div class="tool-body">
+        <div class="tool-steps">
+          <ol class="steps"><li><span class="step-num" style="background:#38BDF8">1</span>
+            <div><div class="step-title">Завантажте основні файли</div><div class="step-desc">У перший блок додайте всі документи, до яких потрібно щось долучити.</div></div></li><li><span class="step-num" style="background:#38BDF8">2</span>
+            <div><div class="step-title">Завантажте спільний файл</div><div class="step-desc">У другий блок додайте один файл, який буде додано до кожного з основних документів.</div></div></li><li><span class="step-num" style="background:#38BDF8">3</span>
+            <div><div class="step-title">Оберіть позицію</div><div class="step-desc">Вкажіть, чи додавати спільний файл на початок, чи в кінець кожного документа.</div></div></li><li><span class="step-num" style="background:#38BDF8">4</span>
+            <div><div class="step-title">Обробіть і завантажте</div><div class="step-desc">Натисніть «Обробити» — кожен основний файл отримає свою копію з долученим спільним файлом, готову до завантаження.</div></div></li></ol>
+          
+        </div>
+        <div class="shot-frame">
+          <img class="shot" data-dark="assets/screens/dark_attach.jpg" data-light="assets/screens/light_attach.jpg" src="assets/screens/dark_attach.jpg" alt="Додати файл до кожного"/>
+        </div>
+      </div>
+    </section>
+    <section class="tool-section" id="tool-enhance">
+      <div class="tool-num" aria-hidden="true">12</div>
+      <div class="tool-header">
+        <img class="tool-icon-big" src="assets/icons/icon_13.png" alt=""/>
+        <div>
+          <h2>Покращення якості PDF</h2>
+          <p class="lead">Приводить до ладу скани й фотографії документів: прибирає шум, підвищує чіткість тексту та за потреби розпізнає його в текстовий шар.</p>
+        </div>
+      </div>
+      <div class="tool-body">
+        <div class="tool-steps">
+          <ol class="steps"><li><span class="step-num" style="background:#C4B5FD">1</span>
+            <div><div class="step-title">Завантажте документ</div><div class="step-desc">Підходить для сканів, фотографій сторінок або будь-якого PDF з низькою якістю зображення.</div></div></li><li><span class="step-num" style="background:#C4B5FD">2</span>
+            <div><div class="step-title">Оберіть опції обробки</div><div class="step-desc">«Покращення тексту» підвищує контраст і чіткість. «Видалення шуму» прибирає зернистість і артефакти сканування. «Чорно-білий документ» дає максимальний контраст без кольору. «Збільшення роздільності» додає деталізації. «OCR» розпізнає текст, щоб документ став придатним для пошуку й копіювання.</div></div></li><li><span class="step-num" style="background:#C4B5FD">3</span>
+            <div><div class="step-title">Налаштуйте силу ефекту</div><div class="step-desc">Для «Покращення тексту» та «Чорно-білий документ» можна регулювати інтенсивність — від м'якої до максимальної.</div></div></li><li><span class="step-num" style="background:#C4B5FD">4</span>
+            <div><div class="step-title">Запустіть обробку</div><div class="step-desc">Натисніть «Покращити PDF» і дочекайтесь завершення — час залежить від кількості сторінок і обраних опцій.</div></div></li><li><span class="step-num" style="background:#C4B5FD">5</span>
+            <div><div class="step-title">Завантажте результат</div><div class="step-desc">Готовий, покращений файл одразу доступний для збереження.</div></div></li></ol>
+          <div class="tip" style="border-color:#C4B5FD"><span class="tip-icon">✓</span><span>Опції можна поєднувати — наприклад, «Видалення шуму» разом з «OCR» одночасно й почистить скан, і зробить його придатним для текстового пошуку.</span></div>
+        </div>
+        <div class="shot-frame">
+          <img class="shot" data-dark="assets/screens/dark_enhance.jpg" data-light="assets/screens/light_enhance.jpg" src="assets/screens/dark_enhance.jpg" alt="Покращення якості PDF"/>
+        </div>
+      </div>
+    </section>
+    <section class="tool-section" id="tool-classify">
+      <div class="tool-num" aria-hidden="true">13</div>
+      <div class="tool-header">
+        <img class="tool-icon-big" src="assets/icons/icon_11.png" alt=""/>
+        <div>
+          <h2>Класифікація PDF</h2>
+          <p class="lead">Автоматично визначає тип кожного документа — договір, рахунок, лист, скан тощо — щоб швидко відсортувати велику кількість файлів.</p>
+        </div>
+      </div>
+      <div class="tool-body">
+        <div class="tool-steps">
+          <ol class="steps"><li><span class="step-num" style="background:#67E8F9">1</span>
+            <div><div class="step-title">Завантажте файли</div><div class="step-desc">Можна перевірити один документ або цілу партію файлів одночасно.</div></div></li><li><span class="step-num" style="background:#67E8F9">2</span>
+            <div><div class="step-title">Натисніть «Класифікувати PDF»</div><div class="step-desc">Аналіз відбувається автоматично на основі вмісту кожного документа.</div></div></li><li><span class="step-num" style="background:#67E8F9">3</span>
+            <div><div class="step-title">Перегляньте результат</div><div class="step-desc">Для кожного файлу показується визначений тип документа та рівень впевненості моделі у відсотках — це дозволяє відразу побачити, які файли варто перевірити вручну.</div></div></li></ol>
+          <div class="tip" style="border-color:#67E8F9"><span class="tip-icon">✓</span><span>Особливо корисно перед подальшою обробкою великого архіву документів — спочатку розсортуйте за типом, а вже потім застосовуйте потрібний інструмент до кожної групи.</span></div>
+        </div>
+        <div class="shot-frame">
+          <img class="shot" data-dark="assets/screens/dark_classify.jpg" data-light="assets/screens/light_classify.jpg" src="assets/screens/dark_classify.jpg" alt="Класифікація PDF"/>
+        </div>
+      </div>
+    </section>
+    <section class="tool-section" id="tool-protect">
+      <div class="tool-num" aria-hidden="true">14</div>
+      <div class="tool-header">
+        <img class="tool-icon-big" src="assets/icons/icon_12.png" alt=""/>
+        <div>
+          <h2>Захист паролем</h2>
+          <p class="lead">Захищає паролем PDF (шифрування AES-256), а також документи Word (.docx) та Excel (.xlsx) — надійний спосіб убезпечити конфіденційні файли перед пересиланням. Той самий інструмент знімає пароль, якщо він відомий.</p>
+        </div>
+      </div>
+      <div class="tool-body">
+        <div class="tool-steps">
+          <ol class="steps"><li><span class="step-num" style="background:#FCD34D">1</span>
+            <div><div class="step-title">Оберіть тип файлу та дію</div><div class="step-desc">Вгорі перемкніть тип документа — PDF, Word (.docx) чи Excel (.xlsx), і дію — «Захистити» або «Зняти захист».</div></div></li><li><span class="step-num" style="background:#FCD34D">2</span>
+            <div><div class="step-title">Завантажте файл</div><div class="step-desc">Оберіть документ відповідного формату, який потрібно захистити або розшифрувати.</div></div></li><li><span class="step-num" style="background:#FCD34D">3</span>
+            <div><div class="step-title">Введіть пароль</div><div class="step-desc">При захисті індикатор надійності одразу покаже, наскільки складно буде підібрати введений пароль. При знятті захисту введіть пароль, яким документ вже зашифровано.</div></div></li><li><span class="step-num" style="background:#FCD34D">4</span>
+            <div><div class="step-title">Налаштуйте дозволи (лише для PDF)</div><div class="step-desc">У «Розширених налаштуваннях» можна окремо дозволити або заборонити друк, копіювання тексту та редагування документа — навіть після введення пароля.</div></div></li><li><span class="step-num" style="background:#FCD34D">5</span>
+            <div><div class="step-title">Натисніть кнопку дії</div><div class="step-desc">Файл буде зашифровано або розшифровано, після чого одразу можна завантажити результат.</div></div></li></ol>
+          <div class="tip" style="border-color:#FCD34D"><span class="tip-icon">✓</span><span>Використовуйте пароль з літерами різного регістру, цифрами та символами — короткий чи передбачуваний пароль значно легше підібрати.</span></div>
+        </div>
+        <div class="shot-frame">
+          <img class="shot" data-dark="assets/screens/dark_protect.jpg" data-light="assets/screens/light_protect.jpg" src="assets/screens/dark_protect.jpg" alt="Захист паролем"/>
+        </div>
+      </div>
+    </section>
+    <section class="tool-section" id="tool-hotkeys">
+      <div class="tool-num" aria-hidden="true">⌨</div>
+      <div class="tool-header">
+        <svg class="tool-icon-big" style="color:#4ADE80" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="6" width="20" height="13" rx="2.4" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M5.5 10h.01M8.5 10h.01M11.5 10h.01M14.5 10h.01M17.5 10h.01M5.5 13h.01M8.5 13h.01M11.5 13h.01M14.5 13h.01M17.5 13h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <path d="M7 16.3h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <h2>Гарячі клавіші</h2>
+          <p class="lead">Керуйте PDFCraft без миші — швидка навігація між інструментами, робота з файлами та запуск обробки одним натисканням. Повний перелік завжди доступний і прямо в застосунку — просто натисніть «?».</p>
+        </div>
+      </div>
+      <div class="hotkeys-grid">
+        <div class="hk-card">
+          <h3>Навігація</h3>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Alt</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">0–9</kbd></span><span class="hk-desc">Перейти до інструменту</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Alt</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">Shift</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">1</kbd></span><span class="hk-desc">Додати файл до кожного</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Alt</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">Shift</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">2</kbd></span><span class="hk-desc">EML → PDF</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Alt</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">Shift</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">3</kbd></span><span class="hk-desc">Класифікація PDF</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Alt</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">Shift</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">4</kbd></span><span class="hk-desc">Захист паролем</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Alt</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">Shift</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">5</kbd></span><span class="hk-desc">Покращення PDF</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Alt</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">→</kbd></span><span class="hk-desc">Наступний інструмент</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Alt</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">←</kbd></span><span class="hk-desc">Попередній інструмент</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Ctrl</kbd><span class="hk-plus">/</span><kbd class="hk-kbd">⌘</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">F</kbd></span><span class="hk-desc">Відкрити пошук у PDF</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Ctrl</kbd><span class="hk-plus">/</span><kbd class="hk-kbd">⌘</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">B</kbd></span><span class="hk-desc">Згорнути / розгорнути сайдбар</span></div>
+        </div>
+        <div class="hk-card">
+          <h3>Файли</h3>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Ctrl</kbd><span class="hk-plus">/</span><kbd class="hk-kbd">⌘</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">O</kbd></span><span class="hk-desc">Відкрити діалог завантаження</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Del</kbd></span><span class="hk-desc">Видалити виділений файл</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Ctrl</kbd><span class="hk-plus">/</span><kbd class="hk-kbd">⌘</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">Shift</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">Del</kbd></span><span class="hk-desc">Очистити всі файли</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Ctrl</kbd><span class="hk-plus">/</span><kbd class="hk-kbd">⌘</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">A</kbd></span><span class="hk-desc">Виділити всі файли</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">F2</kbd></span><span class="hk-desc">Перейменувати виділений файл</span></div>
+        </div>
+        <div class="hk-card">
+          <h3>Дії та обробка</h3>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Ctrl</kbd><span class="hk-plus">/</span><kbd class="hk-kbd">⌘</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">Enter</kbd></span><span class="hk-desc">Запустити обробку</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Esc</kbd></span><span class="hk-desc">Скасувати обробку</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Ctrl</kbd><span class="hk-plus">/</span><kbd class="hk-kbd">⌘</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">S</kbd></span><span class="hk-desc">Завантажити результат</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Ctrl</kbd><span class="hk-plus">/</span><kbd class="hk-kbd">⌘</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">Shift</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">S</kbd></span><span class="hk-desc">Завантажити все (ZIP)</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Ctrl</kbd><span class="hk-plus">/</span><kbd class="hk-kbd">⌘</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">R</kbd></span><span class="hk-desc">Скинути / почати знову</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Ctrl</kbd><span class="hk-plus">/</span><kbd class="hk-kbd">⌘</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">Z</kbd></span><span class="hk-desc">Скасувати останню дію</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Ctrl</kbd><span class="hk-plus">/</span><kbd class="hk-kbd">⌘</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">Y</kbd></span><span class="hk-desc">Повторити скасовану дію</span></div>
+        </div>
+        <div class="hk-card">
+          <h3>Перегляд та редактор сторінок</h3>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Space</kbd></span><span class="hk-desc">Відкрити прев'ю виділеного файлу</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Esc</kbd></span><span class="hk-desc">Закрити модал / прев'ю</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">R</kbd></span><span class="hk-desc">Повернути сторінку за годинниковою</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Shift</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">R</kbd></span><span class="hk-desc">Повернути проти годинникової</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Del</kbd></span><span class="hk-desc">Видалити поточну сторінку</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Ctrl</kbd><span class="hk-plus">/</span><kbd class="hk-kbd">⌘</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">↑</kbd></span><span class="hk-desc">Перемістити сторінку вгору</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Ctrl</kbd><span class="hk-plus">/</span><kbd class="hk-kbd">⌘</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">↓</kbd></span><span class="hk-desc">Перемістити сторінку вниз</span></div>
+        </div>
+        <div class="hk-card">
+          <h3>Інтерфейс</h3>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Ctrl</kbd><span class="hk-plus">/</span><kbd class="hk-kbd">⌘</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">Shift</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">T</kbd></span><span class="hk-desc">Перемкнути тему</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">?</kbd></span><span class="hk-desc">Показати цей список</span></div>
+          <div class="hk-row"><span class="hk-keys"><kbd class="hk-kbd">Ctrl</kbd><span class="hk-plus">/</span><kbd class="hk-kbd">⌘</kbd><span class="hk-plus">+</span><kbd class="hk-kbd">K</kbd></span><span class="hk-desc">Пошук інструментів</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <img src="assets/icons/logo.svg" alt="PDFCraft" class="logo-badge closing-logo"/>
+      <h2>Дякуємо, що обрали PDFCraft</h2>
+      <p class="lead">Якщо виникли питання під час роботи з будь-яким інструментом — відкрийте цю
+      інструкцію повторно через кнопку «Мануал» вгорі праворуч у застосунку, або зверніться до команди підтримки.</p>
+      <div class="end-grid"><a class="endpill" href="#tool-merge" style="border-color:#34D39966">Об'єднати PDF</a><a class="endpill" href="#tool-split" style="border-color:#F8717166">Розбити PDF</a><a class="endpill" href="#tool-pages" style="border-color:#38BDF866">Вибрати сторінки</a><a class="endpill" href="#tool-compress" style="border-color:#FB923C66">Стиснути PDF</a><a class="endpill" href="#tool-converter" style="border-color:#2DD4BF66">Конвертер</a><a class="endpill" href="#tool-eml2pdf" style="border-color:#38BDF866">EML → PDF</a><a class="endpill" href="#tool-pagenums" style="border-color:#FBBF2466">Нумерація сторінок</a><a class="endpill" href="#tool-edit" style="border-color:#F472B666">Редактор PDF</a><a class="endpill" href="#tool-search" style="border-color:#818CF866">Пошук у PDF</a><a class="endpill" href="#tool-renameid" style="border-color:#A78BFA66">Перейменувати / ID</a><a class="endpill" href="#tool-attach" style="border-color:#38BDF866">Додати файл до кожного</a><a class="endpill" href="#tool-enhance" style="border-color:#C4B5FD66">Покращення якості PDF</a><a class="endpill" href="#tool-classify" style="border-color:#67E8F966">Класифікація PDF</a><a class="endpill" href="#tool-protect" style="border-color:#FCD34D66">Захист паролем</a><a class="endpill" href="#tool-hotkeys" style="border-color:#4ADE8066">Гарячі клавіші</a></div>
+      <a class="cta" href="#top">↑ На початок</a>
+    </section>
+  </main>
+
+  <footer class="sitefooter">
+    <span>PDFCraft</span>
+    <span class="sep">/</span>
+    <span>Інструкція користувача</span>
+  </footer>
+
+<script>
+(function() {
+  var root = document.documentElement;
+  // Same key the PDFCraft app itself reads/writes (see App.jsx) — toggling
+  // the theme here persists back to the app too, since this guide is a
+  // same-tab, same-origin navigation away from it, not a separate site.
+  var STORAGE_KEY = 'pdfcraft-theme';
+
+  function applyTheme(theme, persist) {
+    root.setAttribute('data-theme', theme);
+    if (persist !== false) {
+      try { localStorage.setItem(STORAGE_KEY, theme); } catch (e) {}
+    }
+    document.querySelectorAll('img.shot').forEach(function(img) {
+      var src = theme === 'light' ? img.getAttribute('data-light') : img.getAttribute('data-dark');
+      if (src) img.setAttribute('src', src);
+    });
+  }
+
+  // Priority: ?theme= from the URL (opened straight from the app, always wins
+  // and reflects whatever theme the app is currently in) > shared pdfcraft-theme
+  // value (same key the app itself uses) > dark by default. Toggling here
+  // updates that same shared value, so going back to the app picks it up.
+  var initial = 'dark';
+  try {
+    var qsTheme = new URLSearchParams(location.search).get('theme');
+    if (qsTheme === 'light' || qsTheme === 'dark') {
+      initial = qsTheme;
+    } else {
+      var saved = localStorage.getItem(STORAGE_KEY);
+      if (saved === 'light' || saved === 'dark') initial = saved;
+    }
+  } catch (e) {}
+  applyTheme(initial);
+
+  document.getElementById('themeToggle').addEventListener('click', function() {
+    var cur = root.getAttribute('data-theme') || 'dark';
+    applyTheme(cur === 'dark' ? 'light' : 'dark');
+  });
+
+  // Highlight active nav pill based on scroll position
+  var sections = Array.prototype.slice.call(document.querySelectorAll('.tool-section, .overview'));
+  var pills = Array.prototype.slice.call(document.querySelectorAll('.navpill'));
+  function setActive(key) {
+    pills.forEach(function(p) { p.classList.toggle('active', p.getAttribute('data-key') === key); });
+  }
+  var io = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        var id = entry.target.id.replace('tool-', '');
+        setActive(id);
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  sections.forEach(function(s) { io.observe(s); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+venv/
+env/
+
+# Project-specific
+backend/tmp_uploads/
+backend/venv/
+
+# Build artifacts (Electron / PyInstaller — binary, не в repo)
+backend-dist/
+dist-app/
+dist-app-final/
+dist-app-final.zip
+APP/
+APP_extracted/
+electron/dist/
+*.exe
+*.pyd
+*.dll
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Office lock files
+~$*.doc*
+~$*.xls*
+~$*.ppt*
+
+# Node.js
+node_modules/
+dist/
+build/
+.env
+.env.local
+
+# Logs
+*.log
+
+# SSH keys — НІКОЛИ не комітити в git
+gitlab_ci_key
+gitlab_ci_key.pub
+
+# ─── Secrets / local config — never commit ───────────────────────────────────
+.env.*
+!.env.example
+frontend/.env
+backend/.env
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*_ci_key
+*_ci_key.pub
+
+# Local AI-assistant config (may contain API keys)
+.claude/
+.mcp.json
+
+# Caches / temp
+.pytest_cache/
+backend/build/
+backend/dist/
+scripts/_pptx_out/summary.txt

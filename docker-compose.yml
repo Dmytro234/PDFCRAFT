@@ -1,0 +1,91 @@
+services:
+
+  # ── Backend: Flask API ───────────────────────────────────────────────────────
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    image: pdfcraft/backend:latest
+    container_name: pdfcraft-backend
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      FLASK_ENV: production
+      FLASK_DEBUG: "0"
+      PLAYWRIGHT_BROWSERS_PATH: /opt/ms-playwright
+      REDIS_URL: "redis://redis:6379/0"
+    mem_limit: 6g
+    memswap_limit: 6g
+    cpus: "3.0"
+    ports:
+      - "5001:5000"
+    volumes:
+      # Named volume keeps converted files across restarts;
+      # writable by UID 1000 (appuser inside container)
+      - tmp_uploads:/app/tmp_uploads
+    tmpfs:
+      - /tmp:size=4g,mode=1777
+    networks:
+      - pdfcraft-net
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/api/health"]
+      interval: 30s
+      timeout: 10s
+      start_period: 90s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "5"
+
+  # ── Frontend: Nginx + React SPA ──────────────────────────────────────────────
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    image: pdfcraft/frontend:latest
+    container_name: pdfcraft-frontend
+    restart: unless-stopped
+    ports:
+      - "${PORT:-80}:80"
+    networks:
+      - pdfcraft-net
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://127.0.0.1/health"]
+      interval: 30s
+      timeout: 5s
+      start_period: 20s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "3"
+
+  # ── Redis: shared rate-limiter store ────────────────────────────────────────
+  redis:
+    image: redis:7-alpine
+    container_name: pdfcraft-redis
+    restart: unless-stopped
+    command: redis-server --maxmemory 256mb --maxmemory-policy allkeys-lru
+    networks:
+      - pdfcraft-net
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+
+# ── Volumes ──────────────────────────────────────────────────────────────────
+volumes:
+  tmp_uploads:
+    driver: local
+
+# ── Networks ─────────────────────────────────────────────────────────────────
+networks:
+  pdfcraft-net:
+    driver: bridge

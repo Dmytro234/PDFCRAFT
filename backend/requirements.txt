@@ -1,0 +1,9 @@
+# ─── requirements.txt ─────────────────────────────────────────────────────────
+# Full local/dev dependency set: base deps + easyocr (pure-Python OCR fallback,
+# pulls PyTorch ~2.5 GB). NOT used by the Docker image — see requirements-docker.txt.
+# Package versions live in requirements-base.txt; do not duplicate them here.
+# ──────────────────────────────────────────────────────────────────────────────
+
+-r requirements-base.txt
+
+easyocr>=1.7.0          # pure-Python OCR fallback (no external binary)

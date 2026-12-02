@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8" />
+<title>PDFCraft</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: #0F1117;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  .spinner {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: 4px solid rgba(16, 185, 129, 0.15);
+    border-top-color: #10B981;
+    animation: spin 0.9s linear infinite;
+  }
+  .label {
+    color: #9CA3AF;
+    font-size: 14px;
+    letter-spacing: 0.02em;
+  }
+  .logo {
+    color: #10B981;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="logo">PDFCraft</div>
+    <div class="spinner"></div>
+    <div class="label">Запуск застосунку…</div>
+  </div>
+</body>
+</html>

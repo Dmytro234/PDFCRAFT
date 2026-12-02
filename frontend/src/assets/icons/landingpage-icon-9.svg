@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+ <defs>
+ <linearGradient-g`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#FDE68A"/>
+ <stop offset="50%" stop-color="#FBBF24"/>
+ <stop offset="100%" stop-color="#D97706"/>
+ </linearGradient>
+ <linearGradient-s`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#78350f"/><stop offset="100%" stop-color="#3b1500"/>
+ </linearGradient>
+ </defs>
+ <Doc x="6" y="3" w="52" h="58" fold="12"-g`}-s`}/>
+ <Lines x="12" y="14" w="36" count="4" gap="6"/>
+ <rect x="6.5" y="50" width="51" height="11" rx="3" fill="rgba(0,0,0,0.28)"/>
+ <rect x="6" y="49" width="51" height="11" rx="3" fill="url(#pagenums-s)"/>
+ <rect x="6" y="49" width="51" height="4" rx="3" fill="rgba(255,255,255,0.18)"/>
+ <text x="32" y="57.5" fontSize="9" fontWeight="700" textAnchor="middle"
+ fill="rgba(255,255,255,0.9)" fontFamily="system-ui, sans-serif">3 / 12</text>
+ </svg>

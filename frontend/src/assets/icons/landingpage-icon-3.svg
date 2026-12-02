@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+ <defs>
+ <linearGradient-g`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#BAE6FD"/>
+ <stop offset="50%" stop-color="#38BDF8"/>
+ <stop offset="100%" stop-color="#0284C7"/>
+ </linearGradient>
+ <linearGradient-s`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#0c4a6e"/><stop offset="100%" stop-color="#082f49"/>
+ </linearGradient>
+ </defs>
+ <Doc x="8" y="4" w="48" h="56" fold="11"-g`}-s`}/>
+ <rect x="14" y="17" width="9" height="9" rx="2" fill="rgba(255,255,255,0.22)" stroke="rgba(255,255,255,0.5)" stroke-width="1.2"/>
+ <polyline points="16,21.5 19,24.5 24,18.5" stroke="white" stroke-width="2"
+ fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <rect x="26" y="19" width="22" height="2.5" rx="1.2" fill="rgba(255,255,255,0.7)"/>
+ <rect x="26" y="23" width="16" height="2" rx="1" fill="rgba(255,255,255,0.4)"/>
+ <rect x="14" y="32" width="9" height="9" rx="2" fill="rgba(255,255,255,0.22)" stroke="rgba(255,255,255,0.5)" stroke-width="1.2"/>
+ <polyline points="16,36.5 19,39.5 24,33.5" stroke="white" stroke-width="2"
+ fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <rect x="26" y="34" width="22" height="2.5" rx="1.2" fill="rgba(255,255,255,0.7)"/>
+ <rect x="26" y="38" width="16" height="2" rx="1" fill="rgba(255,255,255,0.4)"/>
+ <rect x="14" y="47" width="9" height="9" rx="2" fill="rgba(255,255,255,0.10)" stroke="rgba(255,255,255,0.35)" stroke-width="1.2"/>
+ <rect x="26" y="49" width="22" height="2.5" rx="1.2" fill="rgba(255,255,255,0.45)"/>
+ <rect x="26" y="53" width="14" height="2" rx="1" fill="rgba(255,255,255,0.28)"/>
+ </svg>

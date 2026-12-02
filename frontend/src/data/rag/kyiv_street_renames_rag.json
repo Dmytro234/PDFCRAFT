@@ -1,0 +1,2144 @@
+[
+  {
+    "old_name": "Леніна",
+    "new_name": "Євгена Харченка",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Леніна",
+    "new_name": "Радосинська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Леніна",
+    "new_name": "Сергія Колоса",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Артема",
+    "new_name": "Січових Стрільців",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Дзержинського",
+    "new_name": "Либідська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Дзержинського",
+    "new_name": "Стефана Таранушенка",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Дзержинського площа",
+    "new_name": "Либідська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Щорса",
+    "new_name": "Євгена Коновальця",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Щорса",
+    "new_name": "Вадима Модзалевського",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Кірова",
+    "new_name": "Митрополита Володимира Сабодана",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Горького",
+    "new_name": "Антоновича",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Горького",
+    "new_name": "Кирила Осьмака",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Горького",
+    "new_name": "Анатолія Лупиноса",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Комсомольська",
+    "new_name": "Нектарна",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Комсомольська",
+    "new_name": "Павла Потоцького",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Червоноармійська",
+    "new_name": "Велика Васильківська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Червоноармійська",
+    "new_name": "Заплавна",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Жовтнева",
+    "new_name": "Патріарха Володимира Романюка",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Жовтневий провулок",
+    "new_name": "Сиванівський",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Суворова",
+    "new_name": "Михайла Омеляновича-Павленка",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "559/559",
+    "date": "2016-07-07"
+  },
+  {
+    "old_name": "Кутузова",
+    "new_name": "Генерала Алмазова",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "559/559",
+    "date": "2016-07-07"
+  },
+  {
+    "old_name": "Кутузова провулок",
+    "new_name": "Євгена Гуцола",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "559/559",
+    "date": "2016-07-07"
+  },
+  {
+    "old_name": "Московський",
+    "new_name": "Степана Бандери",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "administrative",
+    "law": "559/559",
+    "date": "2016-07-07"
+  },
+  {
+    "old_name": "Свердлова",
+    "new_name": "Медоносна",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Свердлова провулок",
+    "new_name": "Акацієвий",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Будьонного Маршала",
+    "new_name": "Івана Богуна",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Будьонного 1-й провулок",
+    "new_name": "Василя Кука",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Будьонного 2-й провулок",
+    "new_name": "Хлібний",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Маяковського Володимира",
+    "new_name": "Червоної Калини",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Лермонтова",
+    "new_name": "Вітовецька",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Лермонтова 1-й провулок",
+    "new_name": "Вітовецький",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Лермонтова 2-й провулок",
+    "new_name": "Баштанський",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Лермонтова 3-й провулок",
+    "new_name": "Козаровицький",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Лермонтова 4-й провулок",
+    "new_name": "Болградський",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Лермонтова 5-й провулок",
+    "new_name": "Дмитра Цвітковського",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 18.05.2023",
+    "date": "2023-05-18"
+  },
+  {
+    "old_name": "Достоєвського",
+    "new_name": "Енді Воргола",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Тургенєва",
+    "new_name": "Михайла Осадчого",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 18.05.2023",
+    "date": "2023-05-18"
+  },
+  {
+    "old_name": "Льва Толстого",
+    "new_name": "Гетьмана Павла Скоропадського",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 23.03.2023",
+    "date": "2023-03-23"
+  },
+  {
+    "old_name": "Льва Толстого площа",
+    "new_name": "Українських Героїв",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 23.03.2023",
+    "date": "2023-03-23"
+  },
+  {
+    "old_name": "Пушкінська",
+    "new_name": "Євгена Чикаленка",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 28.10.2022",
+    "date": "2022-10-28"
+  },
+  {
+    "old_name": "Нахімова",
+    "new_name": "Квартальна",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Ватутіна",
+    "new_name": "Територіальної оборони",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Ватутінський провулок",
+    "new_name": "Зазимський",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Московська",
+    "new_name": "Князів Острозьких",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Черняховського",
+    "new_name": "Академіка Заболотного",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Некрасова",
+    "new_name": "Зінаїди Тулуб",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 18.05.2023",
+    "date": "2023-05-18"
+  },
+  {
+    "old_name": "Добролюбова провулок",
+    "new_name": "Паризький",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Герцена",
+    "new_name": "Бабин Яр",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Герцена узвіз",
+    "new_name": "Реп'яхів узвіз",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Плеханова",
+    "new_name": "Академіка Барабашова",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 28.10.2022",
+    "date": "2022-10-28"
+  },
+  {
+    "old_name": "Бєлінського провулок",
+    "new_name": "Алли Горської",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Чернишевського",
+    "new_name": "Петра Сагайдачного",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 28.10.2022",
+    "date": "2022-10-28"
+  },
+  {
+    "old_name": "Гончарова",
+    "new_name": "Брюссельська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Конєва Маршала",
+    "new_name": "Самійла Кішки",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Малиновського Маршала",
+    "new_name": "Героїв полку Азов",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Якубовського Маршала",
+    "new_name": "Героїв Маріуполя",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Жмаченка Генерала",
+    "new_name": "Князя Романа Мстиславича",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Пухова Генерала",
+    "new_name": "Князя Всеволода Ярославича",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Говорова Маршала провулок",
+    "new_name": "Камінь-Каширський",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Тухачевського Маршала",
+    "new_name": "Михайла Драй-Хмари",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Фрунзе",
+    "new_name": "Кирилівська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Фрунзе",
+    "new_name": "Петра Прокоповича",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Фрунзе",
+    "new_name": "Сім'ї Ханенків",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Фрунзе",
+    "new_name": "Петропавлівська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Чапаєва",
+    "new_name": "В'ячеслава Липинського",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Чапаєва",
+    "new_name": "Леоніли Заглади",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Котовського",
+    "new_name": "Пасічна",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Якіра",
+    "new_name": "Деревлянська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Щербакова",
+    "new_name": "Щербаківського Данила",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Шаумяна",
+    "new_name": "Сергія Параджанова",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Воровського",
+    "new_name": "Бульварно-Кудрявська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Воровського",
+    "new_name": "Млинна",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Блюхера",
+    "new_name": "Турчина Ігоря",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Бубнова Андрія",
+    "new_name": "Маричанська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Калініна",
+    "new_name": "Вуликова",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Комуністична",
+    "new_name": "Трипільська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Колективізації",
+    "new_name": "Джеймса Мейса",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Димитрова",
+    "new_name": "Ділова",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Луначарського",
+    "new_name": "Митрополита Андрея Шептицького",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Луначарського Анатолія площа",
+    "new_name": "Пантелеймона Куліша",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Крупської",
+    "new_name": "Павла Чубинського",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Радянська",
+    "new_name": "Отця Анатолія Жураковського",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "40-річчя Жовтня",
+    "new_name": "Голосіївський",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Червонозоряний",
+    "new_name": "Валерія Лобановського",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Червонопрапорна",
+    "new_name": "Пирогівський шлях",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Червонопартизанська",
+    "new_name": "Братів Зерових",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Червоногвардійська",
+    "new_name": "Гната Хоткевича",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Панфіловців",
+    "new_name": "Добровольчих батальйонів",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Командарма Каменєва",
+    "new_name": "Петра Болбочана",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Криленка",
+    "new_name": "Олексія Береста",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Дундича Олеко",
+    "new_name": "Василя Вишиваного",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Федька Івана",
+    "new_name": "Шульгина Володимира",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Юрія Коцюбинського",
+    "new_name": "Володимира Винниченка",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Строкача Тимофія",
+    "new_name": "Сім'ї Стешенків",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Коллонтай",
+    "new_name": "Дмитра Яворницького",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Картвелішвілі",
+    "new_name": "Володимира Покотила",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Антонова-Овсієнка",
+    "new_name": "Наумовича Володимира",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Бонч-Бруєвича",
+    "new_name": "Володимира Дурдуківського",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Ленінська",
+    "new_name": "Петра Дорошенка",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Ленінградська площа",
+    "new_name": "Дарницька",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Калінінська",
+    "new_name": "Юрія Клена",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Профінтерну провулок",
+    "new_name": "Рататюків",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Фадєєва",
+    "new_name": "Анни Ярославни",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Примакова",
+    "new_name": "Глієра Рейнгольда",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Тельмана",
+    "new_name": "Німецька",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Піка Вільгельма",
+    "new_name": "Ружинська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Гавро Лайоша",
+    "new_name": "Йорданська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Мате Залки",
+    "new_name": "Олександра Архипенка",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Гамарника",
+    "new_name": "Квітки Цісик",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Дружби народів СРСР площа",
+    "new_name": "Оболонська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Боженка",
+    "new_name": "Гійома де Боплана",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Жданова",
+    "new_name": "Варвари Маслюченко",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Лазо Сергія",
+    "new_name": "Чурилівська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Серафимовича",
+    "new_name": "Івана Миколайчука",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Руднєва Миколи",
+    "new_name": "Юрія Шевельова",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Сагайдака Степана",
+    "new_name": "Євгена Маланюка",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Давидова Олексія бульвар",
+    "new_name": "Ігоря Шамо",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Марини Раскової",
+    "new_name": "Євгена Сверстюка",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Мильчакова Олександра",
+    "new_name": "Всеволода Нестайка",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Чудновського",
+    "new_name": "Чупринки Григорія",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Дубового Івана",
+    "new_name": "Георгія Тороповського",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Академіка Шліхтера",
+    "new_name": "Вифлеємська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Панаса Любченка",
+    "new_name": "Загородня",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Трутенка Онуфрія",
+    "new_name": "Михайла Максимовича",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Петровського",
+    "new_name": "Світличного Івана",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Красикова Петра",
+    "new_name": "Людмили Проценко",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Майорова Михайла",
+    "new_name": "Петра Калнишевського",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Дегтяренка Петра",
+    "new_name": "Сім'ї Кульженків",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Полупанова",
+    "new_name": "Пріорська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Уборевича Командарма",
+    "new_name": "Академіка Єфремова",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Баумана",
+    "new_name": "Януша Корчака",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Ільїча",
+    "new_name": "Юрія Пасхаліна",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Комінтерну",
+    "new_name": "Хвойна",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Островського Миколи",
+    "new_name": "Патріарха Мстислава Скрипника",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Галі Тимофєєвої",
+    "new_name": "Провіантська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Цюрупинська",
+    "new_name": "Дудника Георгія",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Вєтрова",
+    "new_name": "Назарівська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Смірнова-Ласточкіна",
+    "new_name": "Вознесенський узвіз",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Паризької Комуни",
+    "new_name": "Євгена Маланюка",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Бабушкіна",
+    "new_name": "Безручка Марка",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Бабушкіна провулок",
+    "new_name": "Сеньківський",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Терешкової Валентини",
+    "new_name": "Святищенська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "decommunization",
+    "law": "317-VIII",
+    "date": "2016-05-19"
+  },
+  {
+    "old_name": "Терешкової Валентини 2-й провулок",
+    "new_name": "Христини Алчевської",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Кемеровська",
+    "new_name": "Гетьмана Данила Апостола",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Байкальська",
+    "new_name": "Мелітопольська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Балакірєва",
+    "new_name": "Івана Підкови",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Брянська",
+    "new_name": "Богодухівська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Волзька",
+    "new_name": "Гайдамацька",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Волховська",
+    "new_name": "Енергодарська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Глінки",
+    "new_name": "Максима Березовського",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Двінська",
+    "new_name": "Дністерська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Єнісейська",
+    "new_name": "Бузька",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Камишинська",
+    "new_name": "Покільська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Лобачевського",
+    "new_name": "Княгині Інгігерди",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Маркса Карла",
+    "new_name": "Гуцульська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Маршала Бірюзова",
+    "new_name": "Вербівська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Мічуріна",
+    "new_name": "Ягеллонська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Мічуріна",
+    "new_name": "Морських піхотинців",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Мічуріна",
+    "new_name": "Микільсько-Хутірська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Москворецька",
+    "new_name": "Збруцька",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Новгородська",
+    "new_name": "Новгород-Сіверська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Орловська",
+    "new_name": "Олешківська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Пітерська",
+    "new_name": "Лондонська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Плещеєва",
+    "new_name": "Ходосівська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Псковська",
+    "new_name": "Почаївська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Радищева",
+    "new_name": "Волноваська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Римського-Корсакова",
+    "new_name": "Римська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Ростовська",
+    "new_name": "Луцька",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Смоленська",
+    "new_name": "Сім'ї Бродських",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Ставропольська",
+    "new_name": "Вовчогірська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Таганрозька",
+    "new_name": "Князя Любарта",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Тихорецька",
+    "new_name": "Семена Палія",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Тимірязєвська",
+    "new_name": "Садово-Ботанічна",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Уральська",
+    "new_name": "Чумацька",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Уссурійська",
+    "new_name": "Зеленого Клину",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Яблочкова",
+    "new_name": "Гетьмана Павла Бута",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Россошанська",
+    "new_name": "Отамана Зеленого",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Агітаторська",
+    "new_name": "Видова",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Героїв Війни",
+    "new_name": "Українських повстанців",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Кареловська",
+    "new_name": "Луки Долинського",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Червонопільська",
+    "new_name": "Перемишльська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Тульська площа",
+    "new_name": "Героїв УПА",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Кисловодська",
+    "new_name": "Миргородська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Рибака Натана",
+    "new_name": "Святодухівська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Каблукова Академіка",
+    "new_name": "Віталія Скакуна",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Осиповського",
+    "new_name": "Байди-Вишневецького",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Водників",
+    "new_name": "Свитязька",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Вітчизняна",
+    "new_name": "Опільська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Саврасова",
+    "new_name": "Костопалівська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Сєдова",
+    "new_name": "Чорторийська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Сєрова Валентина",
+    "new_name": "Сірожупанників",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Лодигіна",
+    "new_name": "Тараса Трясила",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Магнітогорський провулок",
+    "new_name": "Херсонський",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Кантемирівський провулок",
+    "new_name": "Корецький",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Бударіна",
+    "new_name": "Українського відродження",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Дежнєва",
+    "new_name": "Миколи Миклухи-Маклая",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Можайська",
+    "new_name": "Сім'ї Житецьких",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Ползунова",
+    "new_name": "Січеславська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 25.08.2022",
+    "date": "2022-08-25"
+  },
+  {
+    "old_name": "Волгоградська",
+    "new_name": "Романа Ратушного",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Героїв Сталінграда",
+    "new_name": "Володимира Івасюка",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Мінський",
+    "new_name": "Литовський",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Декабристів",
+    "new_name": "Братства тарасівців",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Сормовська",
+    "new_name": "Ісмаїла Гаспринського",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Пожарського",
+    "new_name": "Мелетія Смотрицького",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Семашка",
+    "new_name": "Мирослава Поповича",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Академіка Кржижановського",
+    "new_name": "Омеляна Пріцака",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Олександра Бестужева",
+    "new_name": "Гамалаївська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Іскрівська",
+    "new_name": "Джохара Дудаєва",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Грозненська",
+    "new_name": "Ічкерська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Попудренка",
+    "new_name": "Гетьмана Павла Полуботка",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Мурманська",
+    "new_name": "Академіка Кухаря",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Героїв Великої Вітчизняної площа",
+    "new_name": "Наводницька",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Волгоградська площа",
+    "new_name": "Конотопської битви",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Новомічурінська",
+    "new_name": "Князів Ґедиміновичів",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Іртишська",
+    "new_name": "Тетерівська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Кайсарова",
+    "new_name": "Холодноярська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Цілинна",
+    "new_name": "Португальська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "П'ятигорський провулок",
+    "new_name": "Альпійський",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Майкопський провулок",
+    "new_name": "Старобільський",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Генерала Доватора провулок",
+    "new_name": "Дубовий",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Федосєєва",
+    "new_name": "Архітектора Вишневського",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Донський провулок",
+    "new_name": "Караїмський",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Кузбаська",
+    "new_name": "Латвійська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Маршака",
+    "new_name": "Йосипа Маршака",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Радищева провулок",
+    "new_name": "Юрія Матущака",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Радгосп Совки",
+    "new_name": "Пронівська",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 08.09.2022",
+    "date": "2022-09-08"
+  },
+  {
+    "old_name": "Муромська",
+    "new_name": "Володимира Жаботинського",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 28.10.2022",
+    "date": "2022-10-28"
+  },
+  {
+    "old_name": "Бориса Житкова",
+    "new_name": "Братів Малакових",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 28.10.2022",
+    "date": "2022-10-28"
+  },
+  {
+    "old_name": "Перова бульвар",
+    "new_name": "Воскресенський",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 23.03.2023",
+    "date": "2023-03-23"
+  },
+  {
+    "old_name": "Юрія Гагаріна",
+    "new_name": "Леоніда Каденюка",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 23.03.2023",
+    "date": "2023-03-23"
+  },
+  {
+    "old_name": "Визволителів",
+    "new_name": "Георгія Нарбута",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 23.03.2023",
+    "date": "2023-03-23"
+  },
+  {
+    "old_name": "Марини Цвєтаєвої",
+    "new_name": "Олександри Екстер",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 23.03.2023",
+    "date": "2023-03-23"
+  },
+  {
+    "old_name": "Суздальська",
+    "new_name": "Олекси Гірника",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 23.03.2023",
+    "date": "2023-03-23"
+  },
+  {
+    "old_name": "Чкалова",
+    "new_name": "Сергія Світославського",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 18.05.2023",
+    "date": "2023-05-18"
+  },
+  {
+    "old_name": "Тропініна провулок",
+    "new_name": "Анатолія Кудрицького",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 18.01.2024",
+    "date": "2024-01-18"
+  },
+  {
+    "old_name": "Отто Шмідта",
+    "new_name": "Князя Володимира Мономаха",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 18.01.2024",
+    "date": "2024-01-18"
+  },
+  {
+    "old_name": "Академіка Туполєва",
+    "new_name": "Мрії",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 18.01.2024",
+    "date": "2024-01-18"
+  },
+  {
+    "old_name": "Салтикова-Щедріна",
+    "new_name": "Сергія Миронова",
+    "city": "Київ",
+    "oblast": "Київська",
+    "type": "derussification",
+    "law": "Рішення Київради 18.01.2024",
+    "date": "2024-01-18"
+  }
+]

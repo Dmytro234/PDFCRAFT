@@ -1,0 +1,57 @@
+{
+  "name": "pdfcraft",
+  "version": "1.0.0",
+  "description": "PDFCraft — PDF tools",
+  "main": "electron/main.js",
+  "scripts": {
+    "electron:dev": "cross-env ELECTRON_DEV=1 electron .",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "powershell -ExecutionPolicy Bypass -File scripts/build-backend.ps1",
+    "dist": "npm run build:frontend && npm run build:backend && electron-builder --win",
+    "dist:nopack": "electron-builder --win --dir"
+  },
+  "build": {
+    "appId": "com.pdfcraft.app",
+    "productName": "PDFCraft",
+    "copyright": "Copyright © 2025 PDFCraft",
+    "directories": {
+      "output": "dist-app",
+      "buildResources": "electron/assets"
+    },
+    "files": [
+      "electron/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "frontend/dist",
+        "to": "frontend-dist",
+        "filter": ["**/*"]
+      },
+      {
+        "from": "backend-dist",
+        "to": "backend",
+        "filter": ["**/*"]
+      }
+    ],
+    "win": {
+      "target": [
+        { "target": "nsis", "arch": ["x64"] }
+      ],
+      "icon": "electron/assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "PDFCraft",
+      "installerIcon": "electron/assets/icon.ico",
+      "uninstallerIcon": "electron/assets/icon.ico"
+    }
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "electron": "^31.7.7",
+    "electron-builder": "^24.13.3"
+  }
+}

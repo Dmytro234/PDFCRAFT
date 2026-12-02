@@ -1,0 +1,55 @@
+# ─── requirements-base.txt ────────────────────────────────────────────────────
+# SINGLE SOURCE OF TRUTH for backend dependencies (without easyocr — see below).
+# requirements.txt and requirements-docker.txt both include this file via -r,
+# so a package can never be added to one and forgotten in the other.
+# ──────────────────────────────────────────────────────────────────────────────
+
+# ─── Web framework ────────────────────────────────────────────────────────────
+flask>=3.0.0
+flask-cors>=4.0.0
+flask-limiter>=3.5.0   # rate limiting (app.py uses Limiter + REDIS_URL storage)
+python-dotenv>=1.0.0   # loads ../.env at startup (app.py)
+redis>=5.0.0           # storage backend for flask-limiter when REDIS_URL is set
+
+# ─── PDF core ─────────────────────────────────────────────────────────────────
+pikepdf>=8.0.0          # merge / split / optimise PDFs
+pypdf>=4.0.0            # pure-Python PDF utilities (metadata, page ops)
+pymupdf>=1.24.0         # fast PDF text extraction (MuPDF)
+
+# ─── Office documents ─────────────────────────────────────────────────────────
+python-docx>=1.1.0      # read .docx for Python fallback
+openpyxl>=3.1.0         # read/write .xlsx for Python fallback
+lxml>=5.0.0             # XML manipulation for DOCX font scaling (converter.py)
+msoffcrypto-tool>=5.4.0 # encrypt/decrypt password-protected .docx/.xlsx (docx_protect.py, xlsx_protect.py)
+
+# ─── PDF generation (Python fallback for office/text/csv) ────────────────────
+reportlab>=4.1.0        # low-level PDF generation (text, tables, images)
+
+# ─── HTML & Markdown → PDF ────────────────────────────────────────────────────
+playwright>=1.40.0      # headless Chromium HTML→PDF (primary — best CSS/JS fidelity)
+                        # after install run: playwright install chromium
+weasyprint>=61.0        # HTML/CSS → PDF (secondary — good for standards-compliant HTML)
+markdown>=3.6           # .md → HTML
+
+# ─── Images → PDF ─────────────────────────────────────────────────────────────
+Pillow>=10.0.0          # image open/convert/EXIF/multi-TIFF
+cairosvg>=2.7.0         # SVG → PDF (optional — requires cairo shared lib)
+
+# ─── OCR ──────────────────────────────────────────────────────────────────────
+pytesseract>=0.3.13     # Tesseract wrapper (requires Tesseract binary)
+ocrmypdf>=16.0.0        # add OCR text layer to scanned PDFs
+# easyocr is NOT here — it pulls PyTorch (~2.5 GB), impractical for the Docker
+# image. It is added on top in requirements.txt for local/dev installs only.
+
+# ─── PDF → DOCX ───────────────────────────────────────────────────────────────
+pdf2docx>=0.5.8         # text PDF → DOCX (layout preservation)
+
+# ─── PDF → HTML ───────────────────────────────────────────────────────────────
+pdfplumber>=0.10.0      # table detection + text extraction (PDF→HTML)
+pdfminer.six>=20221105  # low-level PDF parsing (used by pdfplumber)
+
+# ─── HTTP client (file downloads in HTML→PDF) ─────────────────────────────────
+requests>=2.31.0
+
+# ─── Optional: wkhtmltopdf wrapper (HTML fallback if WeasyPrint fails) ────────
+# pdfkit>=1.0.0         # uncomment if wkhtmltopdf is installed on the server

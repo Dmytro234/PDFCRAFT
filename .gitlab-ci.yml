@@ -1,0 +1,400 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# PDFCraft CI/CD Pipeline
+#
+# Stages:
+#   test    — backend unit tests + frontend build check
+#   build   — Docker images pushed to GitLab Container Registry (manual until
+#             dind/registry confirmed working on the runner)
+#   deploy  — SSH to production Linux server, pull & restart containers
+#
+# Required GitLab CI/CD Variables (Settings > CI/CD > Variables):
+#   DEPLOY_HOST     — production server IP/hostname  (e.g. 203.0.113.10)
+#   DEPLOY_USER     — SSH user on server             (e.g. deploy)
+#   DEPLOY_SSH_KEY  — private SSH key  (type: File, protected, masked)
+#   DEPLOY_DIR      — app path on server             (e.g. /opt/pdfcraft)
+#   ENV_FILE        — .env for production            (type: File, protected)
+#
+# VM мінімальні вимоги (Linux):
+#   CPU  4 vCPU  (3 під backend-контейнер + 1 на OS/Redis/Nginx)
+#   RAM  10 GB   (6 GB backend mem_limit + 4 GB tmpfs/tmp + ~1 GB OS)
+#   Disk 50 GB SSD  (OS + Docker images ~3 GB + logs + uploads)
+#   Рекомендовано: 6–8 vCPU / 16 GB RAM / 80 GB NVMe SSD
+#
+# build:* jobs потребують privileged runner (docker:dind) і увімкнений
+# Container Registry на self-hosted інстансі — обидва підтверджено робочими,
+# тому build і deploy запускаються автоматично на кожен push у main.
+# ─────────────────────────────────────────────────────────────────────────────
+
+stages:
+  - test
+  - build
+  - deploy
+
+variables:
+  REGISTRY_IMAGE: $CI_REGISTRY_IMAGE
+  IMAGE_TAG: $CI_COMMIT_SHORT_SHA
+  DOCKER_TLS_CERTDIR: "/certs"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# STAGE: test
+# ─────────────────────────────────────────────────────────────────────────────
+
+test:backend:
+  stage: test
+  image: python:3.12-slim
+  cache:
+    key: pip-$CI_COMMIT_REF_SLUG
+    paths:
+      - .pip_cache/
+  variables:
+    PIP_CACHE_DIR: "$CI_PROJECT_DIR/.pip_cache"
+  before_script:
+    - apt-get update -qq && apt-get install -y -qq --no-install-recommends curl
+    - pip install --quiet --cache-dir .pip_cache -r backend/requirements-docker.txt
+  script:
+    - cd backend
+    - python ci_tests.py
+    - echo "--- Flask health smoke test ---"
+    - |
+      python -m flask --app app.py run --host 127.0.0.1 --port 5099 &
+      FLASK_PID=$!
+      sleep 4
+      curl -sf http://127.0.0.1:5099/api/health && echo "Health OK"
+      kill $FLASK_PID 2>/dev/null || true
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "push"
+
+test:frontend:
+  stage: test
+  image: node:20
+  before_script:
+    - cd frontend
+    - npm ci --prefer-offline --silent
+  script:
+    - echo "--- Frontend build ---"
+    - npm run build
+    - echo "--- Build size ---"
+    - du -sh dist/
+    - echo "Frontend build OK"
+  cache:
+    key: node-$CI_COMMIT_REF_SLUG
+    paths:
+      - frontend/node_modules/
+  artifacts:
+    name: frontend-dist-$CI_COMMIT_SHORT_SHA
+    paths:
+      - frontend/dist/
+    expire_in: 2 hours
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "push"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# STAGE: build  (main only, MANUAL until dind/registry confirmed on runner)
+# ─────────────────────────────────────────────────────────────────────────────
+
+build:backend:
+  stage: build
+  image: docker:26
+  services:
+    - docker:26-dind
+  variables:
+    DOCKER_HOST: "tcp://docker:2375"
+    DOCKER_TLS_CERTDIR: ""
+    DOCKER_DRIVER: overlay2
+  # The self-hosted runner only has one privileged dind slot, so build:backend
+  # and build:frontend racing for it in the same stage left one of them
+  # sitting in pending until GitLab's stuck-job detector killed it (~1h
+  # queued, "no matching runners available"). This forces them to queue
+  # instead of contending — one runs, the other waits its turn.
+  resource_group: docker-build
+  # Guards against transient runner-side network blips (e.g. the dind-networked
+  # container briefly failing to resolve/reach the GitLab host during the
+  # automatic git checkout) without masking real build/script failures.
+  retry:
+    max: 2
+    when:
+      - runner_system_failure
+      - stuck_or_timeout_failure
+      - unknown_failure
+  before_script:
+    - docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASSWORD $CI_REGISTRY
+  script:
+    - |
+      IMAGE="${REGISTRY_IMAGE}/backend"
+      docker build \
+        --cache-from "${IMAGE}:latest" \
+        --build-arg BUILDKIT_INLINE_CACHE=1 \
+        --tag "${IMAGE}:${IMAGE_TAG}" \
+        --tag "${IMAGE}:latest" \
+        ./backend
+      docker push "${IMAGE}:${IMAGE_TAG}"
+      docker push "${IMAGE}:latest"
+      echo "Pushed: ${IMAGE}:${IMAGE_TAG}"
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main" && $CI_PIPELINE_SOURCE == "push"
+
+build:frontend:
+  stage: build
+  image: docker:26
+  services:
+    - docker:26-dind
+  variables:
+    DOCKER_HOST: "tcp://docker:2375"
+    DOCKER_TLS_CERTDIR: ""
+    DOCKER_DRIVER: overlay2
+  needs:
+    - job: test:frontend
+      artifacts: true
+  # See build:backend above — same single privileged runner slot.
+  resource_group: docker-build
+  # Guards against transient runner-side network blips (e.g. the dind-networked
+  # container briefly failing to resolve/reach the GitLab host during the
+  # automatic git checkout) without masking real build/script failures.
+  retry:
+    max: 2
+    when:
+      - runner_system_failure
+      - stuck_or_timeout_failure
+      - unknown_failure
+  before_script:
+    - docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASSWORD $CI_REGISTRY
+  script:
+    - |
+      IMAGE="${REGISTRY_IMAGE}/frontend"
+      docker build \
+        --cache-from "${IMAGE}:latest" \
+        --build-arg BUILDKIT_INLINE_CACHE=1 \
+        --tag "${IMAGE}:${IMAGE_TAG}" \
+        --tag "${IMAGE}:latest" \
+        ./frontend
+      docker push "${IMAGE}:${IMAGE_TAG}"
+      docker push "${IMAGE}:latest"
+      echo "Pushed: ${IMAGE}:${IMAGE_TAG}"
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main" && $CI_PIPELINE_SOURCE == "push"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# STAGE: deploy  (main only, after both images built — manual trigger,
+# since build:* are manual; deploy waits on them via needs)
+# ─────────────────────────────────────────────────────────────────────────────
+
+deploy:production:
+  stage: deploy
+  image: alpine:3.19
+  needs:
+    - build:backend
+    - build:frontend
+  before_script:
+    - |
+      if [ -z "${DEPLOY_HOST:-}" ] || [ -z "${DEPLOY_USER:-}" ] || [ -z "${DEPLOY_SSH_KEY:-}" ]; then
+        echo "SKIP: DEPLOY_HOST / DEPLOY_USER / DEPLOY_SSH_KEY not configured — set them in GitLab CI/CD Variables"
+        exit 0
+      fi
+    - apk add --no-cache openssh-client bash
+    - chmod 600 "$DEPLOY_SSH_KEY"
+    - mkdir -p ~/.ssh && chmod 700 ~/.ssh
+    - ssh-keyscan -H "$DEPLOY_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+    # Копіюємо .env на сервер (ENV_FILE — File-тип змінна в GitLab CI)
+    - |
+      if [ -n "${ENV_FILE:-}" ] && [ -f "${ENV_FILE}" ]; then
+        scp -i "$DEPLOY_SSH_KEY" \
+          -o StrictHostKeyChecking=no \
+          "$ENV_FILE" \
+          "${DEPLOY_USER}@${DEPLOY_HOST}:${DEPLOY_DIR}/.env"
+        echo "[OK] .env скопійовано на сервер"
+      else
+        echo "[WARN] ENV_FILE не задано або не існує — .env не оновлюється"
+      fi
+  script:
+    - |
+      # Передаємо змінні через env-файл, щоб уникнути проблем з екрануванням у ssh
+      cat > /tmp/deploy.env << EOF
+      CI_REGISTRY=${CI_REGISTRY}
+      CI_REGISTRY_USER=${CI_REGISTRY_USER}
+      CI_REGISTRY_PASSWORD=${CI_REGISTRY_PASSWORD}
+      REGISTRY_IMAGE=${REGISTRY_IMAGE}
+      IMAGE_TAG=${IMAGE_TAG}
+      DEPLOY_DIR=${DEPLOY_DIR}
+      EOF
+      scp -i "$DEPLOY_SSH_KEY" -o StrictHostKeyChecking=no /tmp/deploy.env "${DEPLOY_USER}@${DEPLOY_HOST}:/tmp/pdfcraft_deploy.env"
+
+      ssh -i "$DEPLOY_SSH_KEY" -o StrictHostKeyChecking=no "${DEPLOY_USER}@${DEPLOY_HOST}" bash << 'ENDSSH'
+      set -euo pipefail
+      set -a; source /tmp/pdfcraft_deploy.env; set +a
+      rm -f /tmp/pdfcraft_deploy.env
+
+      echo "=== [$(date '+%H:%M:%S')] Deploy $IMAGE_TAG ==="
+      cd "$DEPLOY_DIR"
+
+      # Pull latest source
+      git fetch --quiet origin main
+      git reset --hard origin/main
+
+      # Login to registry on server
+      echo "$CI_REGISTRY_PASSWORD" | \
+        docker login -u "$CI_REGISTRY_USER" --password-stdin "$CI_REGISTRY"
+
+      BACKEND_IMAGE="${REGISTRY_IMAGE}/backend:${IMAGE_TAG}"
+      FRONTEND_IMAGE="${REGISTRY_IMAGE}/frontend:${IMAGE_TAG}"
+
+      # Зберігаємо поточні теги для можливого rollback
+      echo "$IMAGE_TAG" > /tmp/pdfcraft_current_tag
+      docker inspect pdfcraft-backend \
+        --format '{{index .Config.Image}}' 2>/dev/null > /tmp/pdfcraft_prev_backend_image || true
+      docker inspect pdfcraft-frontend \
+        --format '{{index .Config.Image}}' 2>/dev/null > /tmp/pdfcraft_prev_frontend_image || true
+
+      # Замінюємо image у docker-compose через override — написано ДО pull,
+      # щоб і backend, і frontend тягнулись через один і той самий механізм
+      # (`docker compose pull`, який читає саме цей override), а не через
+      # окремий `docker pull` з рядком, що міг би розійтись з тим, що реально
+      # бачить compose.
+      cat > docker-compose.override.yml << OVERRIDE
+      services:
+        backend:
+          image: ${BACKEND_IMAGE}
+        frontend:
+          image: ${FRONTEND_IMAGE}
+      OVERRIDE
+
+      echo "--- docker-compose.override.yml ---"
+      cat docker-compose.override.yml
+      echo "--- effective image per service (docker compose config) ---"
+      docker compose config | grep -A1 'image:' || true
+
+      # Symmetric pull for both services through Compose itself (reads the
+      # override above) — identical code path for backend and frontend.
+      docker compose pull backend
+      docker compose pull frontend
+
+      # Fails loudly if a container isn't actually running the image we just
+      # asked for — a hard stop instead of silently deploying stale state
+      # (this is what let the frontend sit on a days-old image undetected).
+      verify_image() {
+        local container="$1" expected="$2"
+        local actual
+        actual=$(docker inspect "$container" --format '{{.Config.Image}}' 2>/dev/null || echo "<not found>")
+        if [ "$actual" != "$expected" ]; then
+          echo "ERROR: $container is running '$actual', expected '$expected'"
+          echo "--- docker compose ps ---"
+          docker compose ps
+          exit 1
+        fi
+        echo "OK: $container running $actual"
+      }
+
+      # Rolling restart: backend -> wait healthy -> frontend
+      # --force-recreate guarantees the container is rebuilt against the new
+      # image even if Compose thinks nothing in the config changed (this bit
+      # frontend specifically: --no-deps + depends_on.condition:service_healthy
+      # made `up` silently no-op and the container kept running the old image).
+      docker compose stop backend
+      docker compose up -d --no-deps --force-recreate backend
+      verify_image pdfcraft-backend "$BACKEND_IMAGE"
+
+      echo "Waiting for backend to become healthy (max 120s)..."
+      for i in $(seq 1 40); do
+        if docker compose exec -T backend curl -sf http://localhost:5000/api/health >/dev/null 2>&1; then
+          echo "Backend healthy after ${i}x3s"
+          break
+        fi
+        if [ $i -eq 40 ]; then
+          echo "ERROR: backend did not become healthy"
+          echo "--- docker compose ps ---"
+          docker compose ps
+          echo "--- backend logs (last 200 lines) ---"
+          docker compose logs --tail=200 backend
+          exit 1
+        fi
+        sleep 3
+      done
+
+      docker compose stop frontend
+      docker compose up -d --no-deps --force-recreate frontend
+      verify_image pdfcraft-frontend "$FRONTEND_IMAGE"
+
+      echo "Waiting for frontend to become healthy (max 60s)..."
+      for i in $(seq 1 20); do
+        if docker compose exec -T frontend wget --no-verbose --tries=1 --spider http://127.0.0.1/health >/dev/null 2>&1; then
+          echo "Frontend healthy after ${i}x3s"
+          break
+        fi
+        if [ $i -eq 20 ]; then
+          echo "ERROR: frontend did not become healthy"
+          echo "--- docker compose ps ---"
+          docker compose ps
+          echo "--- frontend logs (last 200 lines) ---"
+          docker compose logs --tail=200 frontend
+          exit 1
+        fi
+        sleep 3
+      done
+
+      # Prune images older than 72h to free disk
+      docker image prune -f --filter "until=72h" >/dev/null || true
+
+      echo "=== [$(date '+%H:%M:%S')] Deploy complete: $IMAGE_TAG ==="
+      docker compose ps
+      ENDSSH
+  environment:
+    name: production
+    url: http://$DEPLOY_HOST
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main" && $CI_PIPELINE_SOURCE == "push"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Manual rollback (one commit back)
+# ─────────────────────────────────────────────────────────────────────────────
+
+deploy:rollback:
+  stage: deploy
+  image: alpine:3.19
+  before_script:
+    - |
+      if [ -z "${DEPLOY_HOST:-}" ] || [ -z "${DEPLOY_USER:-}" ] || [ -z "${DEPLOY_SSH_KEY:-}" ]; then
+        echo "SKIP: deploy variables not configured"
+        exit 0
+      fi
+    - apk add --no-cache openssh-client bash
+    - eval $(ssh-agent -s)
+    - chmod 600 "$DEPLOY_SSH_KEY"
+    - ssh-add "$DEPLOY_SSH_KEY"
+    - mkdir -p ~/.ssh
+    - ssh-keyscan -H "$DEPLOY_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+  script:
+    - |
+      ssh "${DEPLOY_USER}@${DEPLOY_HOST}" bash << 'ENDSSH'
+      set -euo pipefail
+      echo "=== ROLLBACK: restoring previous images ==="
+
+      PREV_BACKEND=$(cat /tmp/pdfcraft_prev_backend_image 2>/dev/null || echo "")
+      PREV_FRONTEND=$(cat /tmp/pdfcraft_prev_frontend_image 2>/dev/null || echo "")
+
+      if [ -z "$PREV_BACKEND" ] || [ -z "$PREV_FRONTEND" ]; then
+        echo "ERROR: no previous image tags saved — cannot rollback"
+        exit 1
+      fi
+
+      echo "Backend  → $PREV_BACKEND"
+      echo "Frontend → $PREV_FRONTEND"
+
+      cd /opt/pdfcraft
+      cat > docker-compose.override.yml << OVERRIDE
+      services:
+        backend:
+          image: ${PREV_BACKEND}
+        frontend:
+          image: ${PREV_FRONTEND}
+      OVERRIDE
+
+      docker compose up -d --no-deps --no-build backend frontend
+      echo "=== Rollback complete ==="
+      docker compose ps
+      ENDSSH
+  environment:
+    name: production
+    action: prepare
+  when: manual
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
+  allow_failure: false

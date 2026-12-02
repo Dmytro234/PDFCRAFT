@@ -1,0 +1,1213 @@
+[
+  {
+    "file": "app-icon.svg",
+    "hash": "686dbeacc5",
+    "label": null,
+    "used_in": [
+      "App.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "batchdownloadpanel-icon-2.svg",
+    "hash": "003a0b2b28",
+    "label": null,
+    "used_in": [
+      "components\\BatchDownloadPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "batchdownloadpanel-icon-3.svg",
+    "hash": "78dc548183",
+    "label": null,
+    "used_in": [
+      "components\\BatchDownloadPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "batchdownloadpanel-icon-4.svg",
+    "hash": "c559b76192",
+    "label": null,
+    "used_in": [
+      "components\\BatchDownloadPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "batchdownloadpanel-icon-5.svg",
+    "hash": "2e5ea6ba92",
+    "label": null,
+    "used_in": [
+      "components\\BatchDownloadPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "batchdownloadpanel-icon.svg",
+    "hash": "e22c9ca533",
+    "label": null,
+    "used_in": [
+      "components\\BatchDownloadPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "chastynu-rezultativ-znaydeno-cherez-ocr.svg",
+    "hash": "2536e0c6e7",
+    "label": "Частину результатів знайдено через OCR",
+    "used_in": [
+      "components\\PDFSearch.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "dodaty-fayl-do-kozhnoho-pdf.svg",
+    "hash": "47a48370c8",
+    "label": "Додати файл до кожного PDF",
+    "used_in": [
+      "App.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "dodaty-id-do-nazvy-faylu.svg",
+    "hash": "5e63ec4b5e",
+    "label": "Додати ID до назви файлу",
+    "used_in": [
+      "App.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "eml-pdf.svg",
+    "hash": "5f135576f2",
+    "label": "EML → PDF",
+    "used_in": [
+      "App.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "fayl-v-poryadku.svg",
+    "hash": "a9e072144e",
+    "label": "Файл в порядку",
+    "used_in": [
+      "components\\ToolSwitcherPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "filedropzone-icon-2.svg",
+    "hash": "9e0a9733ae",
+    "label": null,
+    "used_in": [
+      "components\\FileDropZone.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "filedropzone-icon.svg",
+    "hash": "436eea9a48",
+    "label": null,
+    "used_in": [
+      "components\\FileDropZone.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "fileitem-icon.svg",
+    "hash": "ca9e977f13",
+    "label": null,
+    "used_in": [
+      "components\\FileItem.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "filelist-icon.svg",
+    "hash": "2dcfc2492c",
+    "label": null,
+    "used_in": [
+      "components\\FileList.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "finalpageorder-icon.svg",
+    "hash": "6acf300a49",
+    "label": null,
+    "used_in": [
+      "components\\FinalPageOrder.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "hardlimitmodal-icon.svg",
+    "hash": "2512f6b266",
+    "label": null,
+    "used_in": [
+      "components\\HardLimitModal.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "historypage-icon.svg",
+    "hash": "5c73b5ebd3",
+    "label": null,
+    "used_in": [
+      "components\\HistoryPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "holovna-storinka.svg",
+    "hash": "e0ea65b1db",
+    "label": "Головна сторінка",
+    "used_in": [
+      "App.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "istoriya-diy.svg",
+    "hash": "b029aac5cf",
+    "label": "Історія дій",
+    "used_in": [
+      "App.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "klasyfikatsiya-dokumentiv-pdf.svg",
+    "hash": "df54153278",
+    "label": "Класифікація документів PDF",
+    "used_in": [
+      "App.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "kompaktnyy-dlya-zmenshennya.svg",
+    "hash": "79e27fc246",
+    "label": "Компактний ([ для зменшення)",
+    "used_in": [
+      "components\\PDFPreviewModal.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "konverter-pdf.svg",
+    "hash": "9b29ce87ee",
+    "label": "Конвертер PDF",
+    "used_in": [
+      "App.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon-10.svg",
+    "hash": "625f86e9a8",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon-11.svg",
+    "hash": "29d6d872dd",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon-12.svg",
+    "hash": "9fff2e2899",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon-13.svg",
+    "hash": "a1b9606952",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon-14.svg",
+    "hash": "d119e3b27e",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon-15.svg",
+    "hash": "5d691ea451",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon-16.svg",
+    "hash": "5164f1bf8b",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon-17.svg",
+    "hash": "3bb04dd125",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon-18.svg",
+    "hash": "df88854983",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon-19.svg",
+    "hash": "f014e12735",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon-2.svg",
+    "hash": "5be57c586c",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon-20.svg",
+    "hash": "bd5080fb85",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon-3.svg",
+    "hash": "9b54e81ab4",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon-4.svg",
+    "hash": "fc9d731ede",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon-5.svg",
+    "hash": "b368e2b457",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon-6.svg",
+    "hash": "5a4bdfc19e",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon-7.svg",
+    "hash": "cf6308d40f",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon-8.svg",
+    "hash": "6948e4f80f",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon-9.svg",
+    "hash": "f58e5d816f",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "landingpage-icon.svg",
+    "hash": "f2e0bcb966",
+    "label": null,
+    "used_in": [
+      "components\\LandingPage.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "limitwarningbanner-icon.svg",
+    "hash": "57ce52ee56",
+    "label": null,
+    "used_in": [
+      "components\\LimitWarningBanner.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "lock-closed.svg",
+    "hash": "manual",
+    "label": "Захист (замок закритий)",
+    "used_in": [
+      "components\\PDFProtect.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "lock-open.svg",
+    "hash": "manual",
+    "label": "Захист (замок відкритий)",
+    "used_in": [
+      "components\\PDFProtect.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "nastupna.svg",
+    "hash": "cc4b61ef00",
+    "label": "Наступна (→)",
+    "used_in": [
+      "components\\PDFPages.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "numeratsiya-storinok.svg",
+    "hash": "ca235a24b8",
+    "label": "Нумерація сторінок",
+    "used_in": [
+      "App.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "obyednannya-pdf.svg",
+    "hash": "3709c1f4f2",
+    "label": "Об'єднання PDF",
+    "used_in": [
+      "App.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfattachfile-icon.svg",
+    "hash": "6164ca697d",
+    "label": null,
+    "used_in": [
+      "components\\PDFAttachFile.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfclassifier-icon-2.svg",
+    "hash": "7e78ffd0a2",
+    "label": null,
+    "used_in": [
+      "components\\PDFClassifier.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfclassifier-icon.svg",
+    "hash": "e0873e2e5c",
+    "label": null,
+    "used_in": [
+      "components\\PDFClassifier.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfcraft-na-holovnu.svg",
+    "hash": "1c2f06652a",
+    "label": "PDFCraft — на головну",
+    "used_in": [
+      "components\\PDFCraftLogo.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfeditor-icon-2.svg",
+    "hash": "65972ae66c",
+    "label": null,
+    "used_in": [
+      "components\\PDFEditor.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfeditor-icon-3.svg",
+    "hash": "24ba2e1fce",
+    "label": null,
+    "used_in": [
+      "components\\PDFEditor.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfeditor-icon-4.svg",
+    "hash": "92761a2a60",
+    "label": null,
+    "used_in": [
+      "components\\PDFEditor.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfeditor-icon-5.svg",
+    "hash": "3589088d8f",
+    "label": null,
+    "used_in": [
+      "components\\PDFEditor.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfeditor-icon-6.svg",
+    "hash": "ad09c0c5f7",
+    "label": null,
+    "used_in": [
+      "components\\PDFEditor.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfeditor-icon-7.svg",
+    "hash": "1769bda84a",
+    "label": null,
+    "used_in": [
+      "components\\PDFEditor.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfeditor-icon-8.svg",
+    "hash": "527d3d8257",
+    "label": null,
+    "used_in": [
+      "components\\PDFEditor.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfeditor-icon-9.svg",
+    "hash": "feb21c09d5",
+    "label": null,
+    "used_in": [
+      "components\\PDFEditor.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfeditor-icon.svg",
+    "hash": "c2841d27d6",
+    "label": null,
+    "used_in": [
+      "components\\PDFEditor.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfenhancer-icon-2.svg",
+    "hash": "6f9fa445c1",
+    "label": null,
+    "used_in": [
+      "components\\PDFEnhancer.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfenhancer-icon-3.svg",
+    "hash": "aae19dc4b1",
+    "label": null,
+    "used_in": [
+      "components\\PDFEnhancer.jsx",
+      "components\\PDFProtect.jsx"
+    ],
+    "occurrences": 2
+  },
+  {
+    "file": "pdfenhancer-icon.svg",
+    "hash": "a780a0bc77",
+    "label": null,
+    "used_in": [
+      "components\\PDFEnhancer.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfpagenumbers-icon.svg",
+    "hash": "337ef4793c",
+    "label": null,
+    "used_in": [
+      "components\\PDFPageNumbers.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfpages-icon.svg",
+    "hash": "e9038f14c8",
+    "label": null,
+    "used_in": [
+      "components\\PDFPages.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfprotect-icon-2.svg",
+    "hash": "bb43cc0486",
+    "label": null,
+    "used_in": [
+      "components\\PDFProtect.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfprotect-icon-3.svg",
+    "hash": "ff4407d3aa",
+    "label": null,
+    "used_in": [
+      "components\\PDFProtect.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfprotect-icon.svg",
+    "hash": "058882fa1a",
+    "label": null,
+    "used_in": [
+      "components\\PDFProtect.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfsearch-icon-2.svg",
+    "hash": "ecae79b005",
+    "label": null,
+    "used_in": [
+      "components\\PDFSearch.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfsearch-icon-3.svg",
+    "hash": "845885089e",
+    "label": null,
+    "used_in": [
+      "components\\PDFSearch.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfsearch-icon-4.svg",
+    "hash": "af89eba63a",
+    "label": null,
+    "used_in": [
+      "components\\PDFSearch.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfsearch-icon-5.svg",
+    "hash": "687630f381",
+    "label": null,
+    "used_in": [
+      "components\\PDFSearch.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfsearch-icon-6.svg",
+    "hash": "d8e1ef7806",
+    "label": null,
+    "used_in": [
+      "components\\PDFSearch.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfsearch-icon-7.svg",
+    "hash": "8f5f337816",
+    "label": null,
+    "used_in": [
+      "components\\PDFSearch.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfsearch-icon.svg",
+    "hash": "9157cc63c3",
+    "label": null,
+    "used_in": [
+      "components\\PDFSearch.jsx"
+    ],
+    "occurrences": 2
+  },
+  {
+    "file": "pdfsplitter-icon-2.svg",
+    "hash": "9546589cb8",
+    "label": null,
+    "used_in": [
+      "components\\PDFSplitter.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfsplitter-icon.svg",
+    "hash": "512b935182",
+    "label": null,
+    "used_in": [
+      "components\\PDFSplitter.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfviewer-icon-2.svg",
+    "hash": "4bad2cc3dd",
+    "label": null,
+    "used_in": [
+      "components\\PDFViewer.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pdfviewer-icon.svg",
+    "hash": "f7286bf135",
+    "label": null,
+    "used_in": [
+      "components\\PDFViewer.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "perehlyanuty-pdf-2.svg",
+    "hash": "7bd12439f4",
+    "label": "Переглянути PDF",
+    "used_in": [
+      "components\\PDFSplitter.jsx",
+      "components\\ResultPanel.jsx"
+    ],
+    "occurrences": 2
+  },
+  {
+    "file": "perehlyanuty-pdf.svg",
+    "hash": "602b2d3328",
+    "label": "Переглянути PDF",
+    "used_in": [
+      "components\\FileItem.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "peremistyty-vhoru.svg",
+    "hash": "928401fda3",
+    "label": "Перемістити вгору",
+    "used_in": [
+      "components\\FileItem.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "peremistyty-vnyz.svg",
+    "hash": "31a99dd384",
+    "label": "Перемістити вниз",
+    "used_in": [
+      "components\\FileItem.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "peretyahnit-dlya-zminy-poryadku-2.svg",
+    "hash": "434de62733",
+    "label": "Перетягніть для зміни порядку",
+    "used_in": [
+      "components\\PDFRenameId.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "peretyahnit-dlya-zminy-poryadku.svg",
+    "hash": "1a0010fc05",
+    "label": "Перетягніть для зміни порядку",
+    "used_in": [
+      "components\\FileItem.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "pokrashchennya-yakosti-pdf.svg",
+    "hash": "9ceb4fc806",
+    "label": "Покращення якості PDF",
+    "used_in": [
+      "App.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "poperednya.svg",
+    "hash": "ecca31ece5",
+    "label": "Попередня (←)",
+    "used_in": [
+      "components\\PDFPages.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "poshuk-tekstu-v-pdf.svg",
+    "hash": "9df8b76953",
+    "label": "Пошук тексту в PDF",
+    "used_in": [
+      "App.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "postactionblock-icon.svg",
+    "hash": "34256075be",
+    "label": null,
+    "used_in": [
+      "components\\PostActionBlock.jsx",
+      "components\\ToolSwitcherPanel.jsx"
+    ],
+    "occurrences": 2
+  },
+  {
+    "file": "povnoekrannyy-dlya-zbilshennya.svg",
+    "hash": "9af4d80510",
+    "label": "Повноекранний (] для збільшення)",
+    "used_in": [
+      "components\\PDFPreviewModal.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "progressbar-icon.svg",
+    "hash": "9fab5ce3ff",
+    "label": null,
+    "used_in": [
+      "components\\ProgressBar.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "redahuvaty-pdf.svg",
+    "hash": "3ec494d854",
+    "label": "Редагувати PDF",
+    "used_in": [
+      "App.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "resultpanel-icon-2.svg",
+    "hash": "0c2660fc5f",
+    "label": null,
+    "used_in": [
+      "components\\ResultPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "resultpanel-icon-3.svg",
+    "hash": "afc4db1c8c",
+    "label": null,
+    "used_in": [
+      "components\\ResultPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "resultpanel-icon-4.svg",
+    "hash": "73a04cc61a",
+    "label": null,
+    "used_in": [
+      "components\\ResultPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "resultpanel-icon.svg",
+    "hash": "b73037fb5c",
+    "label": null,
+    "used_in": [
+      "components\\ResultPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "rezhym-sitky.svg",
+    "hash": "3446bf44e9",
+    "label": "Режим сітки",
+    "used_in": [
+      "components\\PDFSplitter.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "rezhym-strichky.svg",
+    "hash": "9345f11c65",
+    "label": "Режим стрічки",
+    "used_in": [
+      "components\\PDFSplitter.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "rozdilyty-pdf.svg",
+    "hash": "5019905a45",
+    "label": "Розділити PDF",
+    "used_in": [
+      "App.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "skasuvaty.svg",
+    "hash": "1b57013d99",
+    "label": "Скасувати",
+    "used_in": [
+      "components\\ToolSwitchModal.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "standartnyy.svg",
+    "hash": "9b86ff4ffa",
+    "label": "Стандартний",
+    "used_in": [
+      "components\\PDFPreviewModal.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "storinky-pdf.svg",
+    "hash": "f2ee8954b9",
+    "label": "Сторінки PDF",
+    "used_in": [
+      "App.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "stysnuty-pdf.svg",
+    "hash": "86467cd89a",
+    "label": "Стиснути PDF",
+    "used_in": [
+      "App.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "theme-toggle-moon.svg",
+    "hash": "manual",
+    "label": "Перемкнути на темну тему (місяць)",
+    "used_in": [
+      "components\\ThemeToggle.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "theme-toggle-sun.svg",
+    "hash": "manual",
+    "label": "Перемкнути на світлу тему (сонце)",
+    "used_in": [
+      "components\\ThemeToggle.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "toolswitcherpanel-icon-10.svg",
+    "hash": "3d422ca3de",
+    "label": null,
+    "used_in": [
+      "components\\ToolSwitcherPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "toolswitcherpanel-icon-11.svg",
+    "hash": "bb5f287878",
+    "label": null,
+    "used_in": [
+      "components\\ToolSwitcherPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "toolswitcherpanel-icon-12.svg",
+    "hash": "938d293605",
+    "label": null,
+    "used_in": [
+      "components\\ToolSwitcherPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "toolswitcherpanel-icon-13.svg",
+    "hash": "1abd6fe6db",
+    "label": null,
+    "used_in": [
+      "components\\ToolSwitcherPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "toolswitcherpanel-icon-14.svg",
+    "hash": "2c37c75442",
+    "label": null,
+    "used_in": [
+      "components\\ToolSwitcherPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "toolswitcherpanel-icon-15.svg",
+    "hash": "00cd684888",
+    "label": null,
+    "used_in": [
+      "components\\ToolSwitcherPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "toolswitcherpanel-icon-16.svg",
+    "hash": "b8f9587226",
+    "label": null,
+    "used_in": [
+      "components\\ToolSwitcherPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "toolswitcherpanel-icon-2.svg",
+    "hash": "4df5400588",
+    "label": null,
+    "used_in": [
+      "components\\ToolSwitcherPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "toolswitcherpanel-icon-3.svg",
+    "hash": "0690db7180",
+    "label": null,
+    "used_in": [
+      "components\\ToolSwitcherPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "toolswitcherpanel-icon-4.svg",
+    "hash": "aed741b202",
+    "label": null,
+    "used_in": [
+      "components\\ToolSwitcherPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "toolswitcherpanel-icon-5.svg",
+    "hash": "ed3dcd98a3",
+    "label": null,
+    "used_in": [
+      "components\\ToolSwitcherPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "toolswitcherpanel-icon-6.svg",
+    "hash": "630509042f",
+    "label": null,
+    "used_in": [
+      "components\\ToolSwitcherPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "toolswitcherpanel-icon-7.svg",
+    "hash": "77dea408e0",
+    "label": null,
+    "used_in": [
+      "components\\ToolSwitcherPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "toolswitcherpanel-icon-8.svg",
+    "hash": "89746d78a5",
+    "label": null,
+    "used_in": [
+      "components\\ToolSwitcherPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "toolswitcherpanel-icon-9.svg",
+    "hash": "48e73c07ed",
+    "label": null,
+    "used_in": [
+      "components\\ToolSwitcherPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "toolswitcherpanel-icon.svg",
+    "hash": "971496776e",
+    "label": null,
+    "used_in": [
+      "components\\ToolSwitcherPanel.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "vidkryty-posibnyk-korystuvacha-pdf.svg",
+    "hash": "9575021840",
+    "label": "Відкрити посібник користувача (PDF)",
+    "used_in": [
+      "App.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "vybraty-storinky.svg",
+    "hash": "0359edefa2",
+    "label": "Вибрати сторінки",
+    "used_in": [
+      "components\\FileItem.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "vydalyty-fayl.svg",
+    "hash": "56b21df228",
+    "label": "Видалити файл",
+    "used_in": [
+      "components\\FileItem.jsx",
+      "components\\PDFSplitter.jsx"
+    ],
+    "occurrences": 3
+  },
+  {
+    "file": "vydalyty.svg",
+    "hash": "5e6902ddbc",
+    "label": "Видалити",
+    "used_in": [
+      "components\\PDFSplitter.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "zakhyst-parolem-pdf.svg",
+    "hash": "2132e1f54f",
+    "label": "Захист паролем PDF",
+    "used_in": [
+      "App.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "zakryty-2.svg",
+    "hash": "3bb9fbadef",
+    "label": "Закрити",
+    "used_in": [
+      "components\\PDFPages.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "zakryty-escape-2.svg",
+    "hash": "85eb32c569",
+    "label": "Закрити (Escape)",
+    "used_in": [
+      "components\\PDFCompressor.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "zakryty-escape.svg",
+    "hash": "169b0fa919",
+    "label": "Закрити (Escape)",
+    "used_in": [
+      "components\\FilePreviewModal.jsx",
+      "components\\PDFSplitter.jsx"
+    ],
+    "occurrences": 2
+  },
+  {
+    "file": "zakryty.svg",
+    "hash": "a0ab9da74c",
+    "label": "Закрити",
+    "used_in": [
+      "components\\HotkeysCheatSheet.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "zavantazhyty-hotovyy-fayl.svg",
+    "hash": "e12f7d3e67",
+    "label": "Завантажити готовий файл",
+    "used_in": [
+      "components\\PDFEditor.jsx"
+    ],
+    "occurrences": 1
+  },
+  {
+    "file": "zminyty-rozmir.svg",
+    "hash": "225f29ced6",
+    "label": "Змінити розмір",
+    "used_in": [
+      "components\\PDFPreviewModal.jsx"
+    ],
+    "occurrences": 1
+  }
+]

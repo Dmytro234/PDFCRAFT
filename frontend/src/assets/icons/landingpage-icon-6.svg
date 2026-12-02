@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+ <defs>
+ <linearGradient-g`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#FED7AA"/>
+ <stop offset="50%" stop-color="#FB923C"/>
+ <stop offset="100%" stop-color="#EA580C"/>
+ </linearGradient>
+ <linearGradient-s`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#9a3412"/><stop offset="100%" stop-color="#431407"/>
+ </linearGradient>
+ </defs>
+ <Doc x="8" y="4" w="36" h="44" fold="9"-g`}-s`}/>
+ <Lines x="13" y="14" w="26" count="3" gap="5"/>
+ <path d="M22 32 L22 40" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+ <path d="M18 37 L22 41 L26 37" stroke="white" stroke-width="2.2" fill="none"
+ stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+ <path d="M22 26 L22 18" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+ <path d="M18 21 L22 17 L26 21" stroke="white" stroke-width="2.2" fill="none"
+ stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+ <rect x="34" y="42" width="26" height="18" rx="5" fill="rgba(0,0,0,0.3)"/>
+ <rect x="33" y="41" width="26" height="18" rx="5" fill="url(#compress-g)"/>
+ <rect x="33" y="41" width="26" height="7" rx="5" fill="rgba(255,255,255,0.22)"/>
+ <text x="46" y="54" fontSize="10" fontWeight="800" textAnchor="middle"
+ fill="white" fontFamily="system-ui, sans-serif" letterSpacing="0.5">ZIP</text>
+ </svg>

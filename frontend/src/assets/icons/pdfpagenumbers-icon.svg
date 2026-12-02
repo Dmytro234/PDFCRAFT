@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 28" width="20" height="26" fill="none">
+ <rect x="0.75" y="0.75" width="20.5" height="26.5" rx="2.25" class="pn-pos-doc" />
+ <line x1="4" y1="9" x2="18" y2="9" stroke="currentColor" stroke-width="1" opacity=".22"/>
+ <line x1="4" y1="13" x2="18" y2="13" stroke="currentColor" stroke-width="1" opacity=".22"/>
+ <line x1="4" y1="17" x2="18" y2="17" stroke="currentColor" stroke-width="1" opacity=".22"/>
+ <circle r="2.8" class="pn-pos-dot" />
+ </svg>

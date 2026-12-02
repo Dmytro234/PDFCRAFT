@@ -1,0 +1,89 @@
+PDFCraft — PROJECT MAP
+Generated: 2026-06-02
+======================
+
+## STACK
+Frontend : React 18 + Vite  |  frontend/src/
+Backend  : Flask + pikepdf  |  backend/
+CSS      : custom vars + index.css (монолітний, 10 969 рядків)
+Context  : PdfFilesContext — глобальний store файлів
+
+## ENTRY POINTS
+frontend/src/main.jsx          — React root
+frontend/src/App.jsx           — 1133 рядків, головний orchestrator, theme state
+backend/app.py                 — Flask API, маршрути, cleanup loop
+
+## FRONTEND COMPONENTS  (frontend/src/components/)
+--- Великі (потребують часткового читання) ---
+PDFEditor.jsx            2554  редактор сторінок PDF
+PDFSplitter.jsx          1429  розбивка PDF
+PDFConverterUnified.jsx  1094  конвертація (в PDF + PDF→DOCX)
+PDFPages.jsx              939  перегляд/вилучення сторінок
+PDFSearch.jsx             660  пошук тексту по PDF
+PDFCompressor.jsx         653  стиснення
+PDFPageNumbers.jsx        650  нумерація сторінок
+FinalPageOrder.jsx        569  фінальний порядок сторінок
+PDFRenameId.jsx           553  batch-перейменування
+PDFToDocx.jsx             550  PDF → DOCX (legacy wrapper)
+PDFPreview.jsx            321  превʼю сторінок
+PDFViewerModal.jsx        310  модальний viewer
+PDFViewer.jsx             309  базовий viewer
+FilePreviewModal.jsx      269  модальний превʼю файлу
+ToolSwitcherPanel.jsx     267  "Що далі?" — pipeline між інструментами
+PDFPreviewModal.jsx       255  ще один модальний превʼю
+ThemeToggleMorph.jsx      220  Canvas-анімація сонце↔місяць
+
+--- Малі (читати цілком безпечно) ---
+LandingPage.jsx           177  домашня сторінка
+FileItem.jsx              145  рядок файлу у списку
+PageSelector.jsx          143  вибір сторінок
+BatchDownloadPanel.jsx    132  масове завантаження ZIP
+FileList.jsx              130  список файлів
+JarvisPage.jsx            128  Jarvis UI
+CompressionSettings.jsx   113  налаштування стиснення
+ThemeToggle.jsx           103  ЗАСТАРІЛИЙ — замінено ThemeToggleMorph
+FileDropZone.jsx           99  drag-and-drop зона
+HardLimitModal.jsx         78  модалка ліміту
+ToolSwitchModal.jsx        72  модалка переключення
+ProgressBar.jsx            70  прогрес-бар
+ResultPanel.jsx            67  панель результату
+PostActionBlock.jsx        59  блок після дії
+ErrorBoundary.jsx          35  обробник помилок
+PDFCraftLogo.jsx           26  лого
+LimitWarningBanner.jsx     18  банер попередження
+PatternedBackground.jsx    14  фон
+
+--- Icons (PDFCraft/icons/) ---
+SplitIcon / MergeIcon / EditIcon / ConvertIcon /
+RenameIdIcon / CompressIcon / PagesIcon / NumberingIcon  (47-68 рядків кожна)
+
+## BACKEND MODULES  (backend/)
+app.py               534  Flask routes, in-memory store, cleanup
+converter.py        1341  ConversionEngine — основний движок
+pdf_to_html.py       565  PDF→HTML конвертер
+test_converter.py    428  тести
+pdf_processor.py      22  merge_pdfs утиліта
+Dockerfile            99  Docker конфіг
+
+## UTILS / CONFIG / CONTEXT  (frontend/src/)
+context/PdfFilesContext.jsx   99   глобальний store + toast
+config/toolsConfig.js        125   реєстр інструментів
+config/limits.js              17   константи лімітів
+utils/batchZip.js            215   ZIP-пакування результатів
+utils/pdfLoader.js            25   безпечне завантаження PDF
+utils/renderPdfPage.js        52   рендер сторінки canvas
+utils/validatePdf.js          33   валідація файлу
+utils/memoryUtils.js          39   memory helpers
+hooks/usePdfIconAnimation.js  25   іконка-анімація
+pdfCache.js                   44   кеш pdf-doc обʼєктів
+
+## PIPELINE PATTERN
+Кожен інструмент після операції → inject result у ctxFiles →
+ToolSwitcherPanel (getResultFile + resultInfo) →
+наступний інструмент автоматично підхоплює файл при mount
+
+## АРТЕФАКТИ (не видаляти без узгодження)
+ThemeToggleMorph.tsx          — дублікат у корені, оригінал у components/
+PDFCraft Wireframes *.html    — 2.4 MB, дизайн-референс
+APP/ APP_extracted/           — містять APPBOT.md (52 KB) — дублікати
+PROJECT_MAP.txt               — цей файл, оновлювати при великих змінах

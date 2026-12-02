@@ -1,0 +1,8 @@
+# ─── requirements-docker.txt ──────────────────────────────────────────────────
+# Exact dependency set installed in the Docker image (see ../backend/Dockerfile).
+# Identical to requirements-base.txt — easyocr is intentionally excluded
+# (pulls PyTorch ~2.5 GB, impractical for the CPU-only production image).
+# Package versions live in requirements-base.txt; do not duplicate them here.
+# ──────────────────────────────────────────────────────────────────────────────
+
+-r requirements-base.txt

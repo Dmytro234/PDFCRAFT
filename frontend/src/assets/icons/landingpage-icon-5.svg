@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+ <defs>
+ <linearGradient-g`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#BAE6FD"/>
+ <stop offset="50%" stop-color="#38BDF8"/>
+ <stop offset="100%" stop-color="#0284C7"/>
+ </linearGradient>
+ <linearGradient-s`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#0c4a6e"/><stop offset="100%" stop-color="#082f49"/>
+ </linearGradient>
+ <linearGradient-badge`} x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="#7DD3FC"/>
+ <stop offset="100%" stop-color="#0284C7"/>
+ </linearGradient>
+ </defs>
+ <Doc x="3" y="10" w="34" h="44" fold="9"-g`}-s`}/>
+ <Lines x="8" y="20" w="22" count="4" gap="6"/>
+ <Doc x="30" y="2" w="20" h="26" fold="6"-g`}-s`}/>
+ <Lines x="33" y="9" w="13" count="2" gap="5"/>
+ <circle cx="48" cy="50" r="11" fill="rgba(0,0,0,0.28)"/>
+ <circle cx="48" cy="49" r="11"-badge)`}/>
+ <circle cx="48" cy="49" r="11" fill="rgba(255,255,255,0.14)"/>
+ <rect x="43.5" y="47.7" width="9" height="2.6" rx="1.3" fill="white"/>
+ <rect x="46.7" y="44.5" width="2.6" height="9" rx="1.3" fill="white"/>
+ </svg>
